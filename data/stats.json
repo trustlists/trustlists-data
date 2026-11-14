@@ -1,17 +1,17 @@
 {
-  "totalCompanies": 4136,
+  "totalCompanies": 4267,
   "platformCounts": [
     {
       "platform": "Vanta",
-      "count": 2145
+      "count": 2218
     },
     {
       "platform": "SafeBase",
-      "count": 1268
+      "count": 1283
     },
     {
       "platform": "Oneleet",
-      "count": 241
+      "count": 255
     },
     {
       "platform": "Conveyor",
@@ -19,7 +19,7 @@
     },
     {
       "platform": "Secureframe",
-      "count": 111
+      "count": 113
     },
     {
       "platform": "Self-hosted",
@@ -43,7 +43,15 @@
     },
     {
       "platform": "Sprinto",
-      "count": 20
+      "count": 26
+    },
+    {
+      "platform": "Comp AI",
+      "count": 17
+    },
+    {
+      "platform": "Scrut",
+      "count": 12
     },
     {
       "platform": "Delve",
@@ -54,24 +62,16 @@
       "count": 8
     },
     {
+      "platform": "Probo",
+      "count": 7
+    },
+    {
       "platform": "TrustArc",
       "count": 7
     },
     {
-      "platform": "Scrut",
-      "count": 7
-    },
-    {
-      "platform": "Probo",
-      "count": 6
-    },
-    {
-      "platform": "Comp AI",
-      "count": 4
-    },
-    {
       "platform": "Scytale",
-      "count": 4
+      "count": 5
     },
     {
       "platform": "OneTrust",
@@ -84,6 +84,10 @@
     {
       "platform": "Skypher",
       "count": 2
+    },
+    {
+      "platform": "Paramify",
+      "count": 1
     },
     {
       "platform": "Thoropass",
@@ -106,5 +110,5 @@
       "count": 1
     }
   ],
-  "generated": "2026-10-08T15:45:11.636Z"
+  "generated": "2026-11-14T22:43:03.015Z"
 }
