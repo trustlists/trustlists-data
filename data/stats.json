@@ -1,25 +1,33 @@
 {
-  "totalCompanies": 4349,
+  "totalCompanies": 4641,
   "platformCounts": [
     {
       "platform": "Vanta",
-      "count": 2229
+      "count": 2240
     },
     {
       "platform": "SafeBase",
-      "count": 1288
+      "count": 1339
     },
     {
       "platform": "Oneleet",
-      "count": 255
+      "count": 263
+    },
+    {
+      "platform": "Sprinto",
+      "count": 146
     },
     {
       "platform": "Conveyor",
-      "count": 129
+      "count": 134
     },
     {
       "platform": "Secureframe",
-      "count": 113
+      "count": 119
+    },
+    {
+      "platform": "Comp AI",
+      "count": 77
     },
     {
       "platform": "Akitra",
@@ -34,8 +42,8 @@
       "count": 35
     },
     {
-      "platform": "Sprinto",
-      "count": 33
+      "platform": "Scrut",
+      "count": 34
     },
     {
       "platform": "Bastion",
@@ -47,26 +55,22 @@
     },
     {
       "platform": "SecurityPal",
-      "count": 28
-    },
-    {
-      "platform": "Comp AI",
-      "count": 20
-    },
-    {
-      "platform": "Scrut",
-      "count": 14
-    },
-    {
-      "platform": "Delve",
-      "count": 8
+      "count": 30
     },
     {
       "platform": "Wolfia",
-      "count": 8
+      "count": 14
     },
     {
       "platform": "Probo",
+      "count": 14
+    },
+    {
+      "platform": "Scytale",
+      "count": 9
+    },
+    {
+      "platform": "Delve",
       "count": 8
     },
     {
@@ -78,15 +82,15 @@
       "count": 7
     },
     {
-      "platform": "Scytale",
-      "count": 5
+      "platform": "Responsive",
+      "count": 3
     },
     {
       "platform": "OneTrust",
       "count": 3
     },
     {
-      "platform": "Responsive",
+      "platform": "Strikegraph",
       "count": 2
     },
     {
@@ -102,11 +106,11 @@
       "count": 1
     },
     {
-      "platform": "Iru",
+      "platform": "TrustCloud",
       "count": 1
     },
     {
-      "platform": "Strikegraph",
+      "platform": "Iru",
       "count": 1
     },
     {
@@ -118,5 +122,5 @@
       "count": 1
     }
   ],
-  "generated": "2026-11-28T03:17:06.929Z"
+  "generated": "2026-11-28T22:39:41.013Z"
 }
