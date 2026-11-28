@@ -4,7 +4,11 @@
   "title": "TrustLists compliance framework dataset",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "asOf", "frameworks"],
+  "required": [
+    "schemaVersion",
+    "asOf",
+    "frameworks"
+  ],
   "properties": {
     "schemaVersion": {
       "const": "1.0.0"
@@ -109,7 +113,11 @@
           ]
         },
         "status": {
-          "enum": ["active", "renamed", "retired"]
+          "enum": [
+            "active",
+            "renamed",
+            "retired"
+          ]
         },
         "renamedTo": {
           "$ref": "#/$defs/nonEmptyString"
@@ -117,7 +125,10 @@
         "owner": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["name", "url"],
+          "required": [
+            "name",
+            "url"
+          ],
           "properties": {
             "name": {
               "$ref": "#/$defs/nonEmptyString"
@@ -176,15 +187,24 @@
           "$ref": "#/$defs/stringList"
         },
         "typicalTimeline": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "validity": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["termMonths", "basis"],
+          "required": [
+            "termMonths",
+            "basis"
+          ],
           "properties": {
             "termMonths": {
-              "type": ["integer", "null"],
+              "type": [
+                "integer",
+                "null"
+              ],
               "minimum": 1
             },
             "basis": {
@@ -195,10 +215,16 @@
         "verification": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["publicRegistry", "whatToAskFor"],
+          "required": [
+            "publicRegistry",
+            "whatToAskFor"
+          ],
           "properties": {
             "publicRegistry": {
-              "type": ["string", "null"],
+              "type": [
+                "string",
+                "null"
+              ],
               "format": "uri"
             },
             "whatToAskFor": {
@@ -207,14 +233,21 @@
           }
         },
         "currentVersion": {
-          "type": ["string", "null"]
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "upcomingDeadlines": {
           "type": "array",
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["date", "summary", "source"],
+            "required": [
+              "date",
+              "summary",
+              "source"
+            ],
             "properties": {
               "date": {
                 "type": "string",
@@ -241,7 +274,10 @@
         "terminology": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["preferred", "avoid"],
+          "required": [
+            "preferred",
+            "avoid"
+          ],
           "properties": {
             "preferred": {
               "$ref": "#/$defs/nonEmptyString"
@@ -259,7 +295,12 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["url", "claim", "retrievedAt", "primary"],
+            "required": [
+              "url",
+              "claim",
+              "retrievedAt",
+              "primary"
+            ],
             "properties": {
               "url": {
                 "type": "string",
@@ -284,7 +325,11 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["url", "type", "frequency"],
+            "required": [
+              "url",
+              "type",
+              "frequency"
+            ],
             "properties": {
               "url": {
                 "type": "string",
@@ -292,10 +337,20 @@
                 "pattern": "^https://"
               },
               "type": {
-                "enum": ["standard", "regulation", "program", "registry", "news"]
+                "enum": [
+                  "standard",
+                  "regulation",
+                  "program",
+                  "registry",
+                  "news"
+                ]
               },
               "frequency": {
-                "enum": ["weekly", "monthly", "quarterly"]
+                "enum": [
+                  "weekly",
+                  "monthly",
+                  "quarterly"
+                ]
               }
             }
           }
@@ -313,7 +368,11 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["date", "summary", "source"],
+            "required": [
+              "date",
+              "summary",
+              "source"
+            ],
             "properties": {
               "date": {
                 "type": "string",
@@ -344,6 +403,9 @@
           "additionalProperties": {
             "$ref": "#/$defs/nonEmptyString"
           }
+        },
+        "details": {
+          "$ref": "#/$defs/details"
         }
       },
       "allOf": [
@@ -356,7 +418,9 @@
             }
           },
           "then": {
-            "required": ["renamedTo"]
+            "required": [
+              "renamedTo"
+            ]
           }
         },
         {
@@ -377,6 +441,124 @@
           }
         }
       ]
+    },
+    "namedItems": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "items"
+      ],
+      "properties": {
+        "intro": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "description"
+            ],
+            "properties": {
+              "name": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "description": {
+                "$ref": "#/$defs/nonEmptyString"
+              }
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "overview"
+      ],
+      "properties": {
+        "overview": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "scope": {
+          "$ref": "#/$defs/namedItems"
+        },
+        "levels": {
+          "$ref": "#/$defs/namedItems"
+        },
+        "process": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title",
+              "description"
+            ],
+            "properties": {
+              "title": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "description": {
+                "$ref": "#/$defs/nonEmptyString"
+              }
+            }
+          }
+        },
+        "maintenance": {
+          "$ref": "#/$defs/stringList"
+        },
+        "requirements": {
+          "$ref": "#/$defs/namedItems"
+        },
+        "enforcement": {
+          "$ref": "#/$defs/stringList"
+        },
+        "dueDiligence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "request"
+          ],
+          "properties": {
+            "request": {
+              "$ref": "#/$defs/stringList"
+            },
+            "redFlags": {
+              "$ref": "#/$defs/stringList"
+            }
+          }
+        },
+        "faqs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "question",
+              "answer"
+            ],
+            "properties": {
+              "question": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "answer": {
+                "$ref": "#/$defs/nonEmptyString"
+              }
+            }
+          }
+        }
+      }
     }
   }
 }

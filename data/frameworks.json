@@ -1096,6 +1096,114 @@
           "claim": "HHS describes the HIPAA Privacy, Security, and Breach Notification Rules, who must comply, and the required protections; HHS does not issue a general HIPAA compliance certificate.",
           "retrievedAt": "2026-11-27",
           "primary": true
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html",
+          "claim": "HHS summary of the Security Rule: who is covered, ePHI scope, administrative, physical, and technical safeguards with CFR citations, required vs addressable specifications, BAA requirements, six-year documentation retention, HITECH direct liability for business associates.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html",
+          "claim": "HHS summary of the Privacy Rule: covered entities, business associates, minimum necessary, notice of privacy practices, accounting of disclosures, privacy official, and OCR's 30-day notice and hearing right before a civil money penalty.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",
+          "claim": "Breach Notification Rule at 45 CFR 164.400 to 414: definition of breach, unsecured PHI, 60-day individual, media, HHS, and business associate notice deadlines, and annual reporting of breaches under 500 individuals.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html",
+          "claim": "Definition and examples of business associates, BAA content requirements under 45 CFR 164.504(e) and 164.314(a), subcontractor BAAs, and the limits of the conduit exception.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "claim": "A cloud service provider that maintains ePHI is a business associate even if it stores only encrypted ePHI without the decryption key.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/faq/2003/are-we-required-to-certify-our-organizations-compliance-with-the-standards/index.html",
+          "claim": "No HIPAA standard requires certification of compliance; HHS does not endorse or recognize private certifications regarding the Security Rule.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/hipaa-security-rule-nprm/index.html",
+          "claim": "OCR issued a Security Rule NPRM on 2024-12-27; the current Security Rule remains in effect during rulemaking.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2025/01/06/2024-30983/hipaa-security-rule-to-strengthen-the-cybersecurity-of-electronic-protected-health-information",
+          "claim": "Federal Register publication of the HIPAA Security Rule proposed rule on 2025-01-06.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160/subpart-D/section-160.404",
+          "claim": "45 CFR 160.404: four culpability tiers and statutory per-violation and calendar-year penalty limits; inflation-adjusted amounts published annually at 45 CFR part 102.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-102/section-102.3",
+          "claim": "45 CFR 102.3 table: current inflation-adjusted HIPAA civil money penalty minimums, maximums, and calendar-year caps for each tier.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2026/01/28/2026-01688/annual-civil-monetary-penalties-inflation-adjustment",
+          "claim": "HHS annual inflation adjustment (91 FR 3665, 2026-01-28): HIPAA tier amounts of $145, $1,461, $14,602, and $73,011 minimums, $73,011 and $2,190,294 maximums, and $2,190,294 calendar-year cap; applicable to penalties assessed on or after publication for violations on or after 2015-11-02.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2019/04/30/2019-08530/notification-of-enforcement-discretion-regarding-hipaa-civil-money-penalties",
+          "claim": "HHS enforcement discretion (84 FR 18151): separate annual caps per tier of $25,000, $100,000, $250,000, and $1,500,000, effective indefinitely pending further rulemaking.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/hitech-act-enforcement-interim-final-rule/index.html",
+          "claim": "HITECH section 13410(d) four violation categories and penalty tiers; no penalty for a violation not due to willful neglect that is corrected within 30 days.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap7-subchapXI-partC-sec1320d-6.htm",
+          "claim": "42 U.S.C. 1320d-6 criminal penalties: $50,000 and 1 year; $100,000 and 5 years under false pretenses; $250,000 and 10 years with intent to sell or use for gain or malicious harm.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/state-attorneys-general/index.html",
+          "claim": "HITECH section 13410(e) authorizes state attorneys general to bring civil actions for damages or injunctions for Privacy and Security Rule violations, with prior notice to HHS.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/enforcement-process/index.html",
+          "claim": "OCR enforces through complaint investigations, compliance reviews, and outreach, and refers possible criminal violations to DOJ.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/index.html",
+          "claim": "Resolution agreements generally run three years with HHS monitoring and may include a payment; HHS publishes resolution agreements and civil money penalties.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+          "claim": "OCR investigates all breaches affecting 500 or more individuals and publishes those breach reports on its breach portal.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
         }
       ],
       "monitor": [
@@ -1115,8 +1223,183 @@
         }
       ],
       "published": true,
-      "needsReview": false,
-      "fieldNeedsReview": {}
+      "needsReview": true,
+      "fieldNeedsReview": {
+        "/details/enforcement": "The 2019 per-tier annual caps are stated in pre-inflation amounts. HHS does not publish inflation-adjusted figures for them in 45 CFR 102.3, and I could not confirm from a primary source whether OCR still applies this discretion in 2026 beyond the notice's own 'effective indefinitely' language.",
+        "/details/maintenance": "The Security Rule NPRM status is based on HHS pages last reviewed 2024-12-27 and 2026-08-07, which describe the current rule as in effect. Confirm no final rule has been published before release."
+      },
+      "details": {
+        "overview": [
+          "HIPAA is the Health Insurance Portability and Accountability Act of 1996 (Public Law 104-191). Its Administrative Simplification provisions directed HHS to adopt national standards for electronic health care transactions and for the privacy and security of health information. HHS issued those standards as the HIPAA Rules at 45 CFR Parts 160, 162, and 164.",
+          "The HHS Office for Civil Rights (OCR) administers and enforces the Privacy, Security, and Breach Notification Rules. The rules apply to covered entities (health plans, health care clearinghouses, and health care providers that conduct standard transactions electronically) and to their business associates. The HITECH Act of 2009 and the 2013 Omnibus Final Rule made business associates and their subcontractors directly liable for Security Rule compliance and for certain Privacy Rule and breach notification obligations.",
+          "HIPAA is a legal obligation, not a certification program. HHS states that no standard requires an organization to certify compliance and that HHS does not endorse or recognize private \"certifications\" regarding the Security Rule. In vendor review, the core artifact is a signed business associate agreement (BAA), backed by evidence of a current risk analysis, safeguards, and breach response procedures."
+        ],
+        "scope": {
+          "intro": "HIPAA obligations depend on the organization's role and on whether it handles protected health information (PHI).",
+          "items": [
+            {
+              "name": "Covered entities",
+              "description": "Health plans, health care clearinghouses, and health care providers that transmit health information electronically in connection with a transaction for which HHS has adopted a standard (45 CFR 160.103)."
+            },
+            {
+              "name": "Business associates",
+              "description": "A person or organization that creates, receives, maintains, or transmits PHI on behalf of a covered entity, or provides certain services involving PHI. Any subcontractor that does the same for a business associate is also a business associate (45 CFR 160.103)."
+            },
+            {
+              "name": "Privacy Rule",
+              "description": "Sets standards for permitted uses and disclosures of PHI in any form, the minimum necessary standard, the notice of privacy practices, and individual rights such as access and an accounting of disclosures (45 CFR Part 160 and Part 164, Subparts A and E)."
+            },
+            {
+              "name": "Security Rule",
+              "description": "Requires administrative, physical, and technical safeguards for electronic PHI (ePHI) only. It does not apply to PHI on paper or spoken aloud (45 CFR Part 160 and Part 164, Subparts A and C)."
+            },
+            {
+              "name": "Breach Notification Rule",
+              "description": "Requires notice after a breach of unsecured PHI to affected individuals, to HHS, and in some cases to the media. Business associates must notify the covered entity (45 CFR 164.400 to 164.414)."
+            },
+            {
+              "name": "Enforcement Rule",
+              "description": "Sets the procedures for investigations, civil money penalties, and hearings for all the Administrative Simplification Rules (45 CFR Part 160, Subparts C, D, and E)."
+            }
+          ]
+        },
+        "process": [
+          {
+            "title": "Determine the role",
+            "description": "The organization's legal or compliance team decides whether it acts as a covered entity, a business associate, or a subcontractor business associate for each service, using the definitions in 45 CFR 160.103."
+          },
+          {
+            "title": "Perform a risk analysis",
+            "description": "The organization, often with its security team or an outside assessor, performs an accurate and thorough assessment of risks and vulnerabilities to the confidentiality, integrity, and availability of the ePHI it holds (45 CFR 164.308(a)(1)(ii)(A))."
+          },
+          {
+            "title": "Implement safeguards",
+            "description": "The organization implements administrative, physical, and technical safeguards that reduce the identified risks to a reasonable and appropriate level. For each addressable implementation specification, it either implements it or documents why it is not reasonable and appropriate and what equivalent measure it adopted (45 CFR 164.306(d))."
+          },
+          {
+            "title": "Assign officials and train staff",
+            "description": "The organization designates a security official (45 CFR 164.308(a)(2)). A covered entity also designates a privacy official and a complaint contact. Both roles adopt written policies, train the workforce, and apply sanctions for violations."
+          },
+          {
+            "title": "Execute business associate agreements",
+            "description": "Covered entities sign BAAs with their business associates, and business associates sign BAAs with subcontractors that handle PHI, before PHI is disclosed (45 CFR 164.308(b), 164.314(a), 164.504(e))."
+          },
+          {
+            "title": "Set up incident and breach procedures",
+            "description": "The organization documents how it identifies, responds to, and records security incidents (45 CFR 164.308(a)(6)) and how it assesses and reports breaches of unsecured PHI within the deadlines in 45 CFR 164.404 to 164.410."
+          },
+          {
+            "title": "Evaluate periodically",
+            "description": "The organization performs a periodic technical and non-technical evaluation of how well its policies and procedures meet the Security Rule (45 CFR 164.308(a)(8)). Internal staff or an external organization can perform it."
+          }
+        ],
+        "maintenance": [
+          "HIPAA has no renewal cycle. The obligations apply continuously for as long as the organization creates, receives, maintains, or transmits PHI.",
+          "The Security Rule requires a regulated entity to review and modify its security measures as needed and to update its documentation (45 CFR 164.306(e)). It must also reevaluate risks to ePHI regularly and assess the need for a new evaluation after changes such as new technology.",
+          "Required Security Rule documentation must be retained for six years from the date it was created or the date it was last in effect, whichever is later (45 CFR 164.316(b)(2)(i)).",
+          "Covered entities log breaches affecting fewer than 500 individuals and report them to HHS no later than 60 days after the end of the calendar year in which they were discovered.",
+          "OCR published a Security Rule notice of proposed rulemaking in the Federal Register on 2025-01-06. HHS states that the current Security Rule remains in effect while that rulemaking is pending."
+        ],
+        "requirements": {
+          "intro": "These are the main obligations, named as HHS names them in its rule summaries. Citations are to 45 CFR Part 164.",
+          "items": [
+            {
+              "name": "Security management process",
+              "description": "Risk analysis, risk management, a sanction policy, and regular review of information system activity records (164.308(a)(1))."
+            },
+            {
+              "name": "Workforce and access management",
+              "description": "Workforce security and information access management policies so that workforce members get access to ePHI only when appropriate for their role (164.308(a)(3) and (a)(4))."
+            },
+            {
+              "name": "Security awareness and training",
+              "description": "Training for all workforce members on security policies and procedures (164.308(a)(5))."
+            },
+            {
+              "name": "Security incident procedures",
+              "description": "Identify and respond to suspected or known security incidents, mitigate harmful effects where possible, and document incidents and outcomes (164.308(a)(6))."
+            },
+            {
+              "name": "Contingency plan",
+              "description": "Data backup, disaster recovery, and emergency mode operation plans for systems that contain ePHI (164.308(a)(7))."
+            },
+            {
+              "name": "Physical safeguards",
+              "description": "Facility access controls, workstation use and security, and device and media controls, including removal of ePHI before media reuse (164.310)."
+            },
+            {
+              "name": "Technical safeguards",
+              "description": "Access control, audit controls, integrity controls, person or entity authentication, and transmission security for ePHI (164.312)."
+            },
+            {
+              "name": "Business associate contracts",
+              "description": "Written agreements that require the business associate to comply with the Security Rule, flow the same terms down to subcontractors, and report security incidents and breaches (164.308(b), 164.314(a), 164.504(e))."
+            },
+            {
+              "name": "Uses, disclosures, and minimum necessary",
+              "description": "PHI may be used or disclosed only as the Privacy Rule permits or requires, and covered entities must make reasonable efforts to limit uses, disclosures, and requests to the minimum necessary (164.502, 164.514(d))."
+            },
+            {
+              "name": "Breach notification",
+              "description": "Covered entities notify individuals without unreasonable delay and no later than 60 days after discovery, notify HHS, and notify the media for breaches affecting more than 500 residents of a state or jurisdiction. Business associates notify the covered entity no later than 60 days after discovery (164.404 to 164.410)."
+            }
+          ]
+        },
+        "enforcement": [
+          "OCR enforces the Privacy, Security, and Breach Notification Rules by investigating complaints, conducting compliance reviews, and investigating every reported breach affecting 500 or more individuals. OCR refers possible criminal violations to the Department of Justice.",
+          "Most OCR cases close with technical assistance or a resolution agreement. HHS describes a resolution agreement as a settlement in which the entity agrees to corrective obligations and reports to HHS, generally for three years, and it may include a payment. HHS publishes resolution agreements and civil money penalties on its website.",
+          "Civil money penalties follow four culpability tiers in 45 CFR 160.404(b)(2). As adjusted for inflation in 45 CFR 102.3 (91 FR 3665, 2026-01-28), the per-violation ranges are: did not know, $145 to $73,011; reasonable cause and not willful neglect, $1,461 to $73,011; willful neglect corrected within 30 days, $14,602 to $73,011; willful neglect not corrected within 30 days, $73,011 to $2,190,294. The calendar-year cap for identical violations is $2,190,294 in each tier. These amounts apply to penalties assessed on or after 2026-01-28 for violations that occurred on or after 2015-11-02.",
+          "In a notice published 2019-04-30 (84 FR 18151), HHS said that, as a matter of enforcement discretion and pending further rulemaking, it applies a separate annual cap to each tier: $25,000, $100,000, $250,000, and $1,500,000 before inflation adjustment. The notice states that this discretion is effective indefinitely.",
+          "Under HITECH section 13410, HHS may not impose a civil money penalty for a violation that was not due to willful neglect and was corrected within 30 days. Before imposing a penalty, OCR notifies the entity, which has 30 days to submit evidence of mitigating circumstances and may request an administrative hearing.",
+          "Criminal penalties under 42 U.S.C. 1320d-6 apply to knowingly obtaining or disclosing individually identifiable health information in violation of HIPAA: up to $50,000 and 1 year in prison; up to $100,000 and 5 years if committed under false pretenses; up to $250,000 and 10 years if committed with intent to sell, transfer, or use the information for commercial advantage, personal gain, or malicious harm.",
+          "HITECH section 13410(e) authorizes state attorneys general to bring civil actions on behalf of state residents for Privacy and Security Rule violations, to obtain damages or to enjoin further violations. They must notify HHS before filing."
+        ],
+        "dueDiligence": {
+          "request": [
+            "Ask the vendor to confirm in writing whether it acts as a business associate for the service in scope. A cloud provider that stores ePHI is a business associate even if it holds only encrypted data and no decryption key, per HHS cloud computing guidance.",
+            "Request a signed BAA and check it against 45 CFR 164.504(e) and 164.314(a): permitted and required uses and disclosures, a commitment to comply with the Security Rule, subcontractor flow-down, reporting of security incidents and breaches, and support for individual access, amendment, and accounting requests.",
+            "Check the breach notice timeline in the BAA. The regulatory outer limit for a business associate is 60 days from discovery, and many covered entities negotiate a shorter period.",
+            "Ask for the date and scope of the vendor's most recent Security Rule risk analysis and its risk management plan. Confirm the analysis covers the systems that will hold your ePHI.",
+            "Ask for the most recent evaluation under 45 CFR 164.308(a)(8), who performed it, and its date. Treat a third-party assessment or attestation report as supporting evidence of safeguards, not as HIPAA certification.",
+            "Request the list of subcontractors that will create, receive, maintain, or transmit your PHI, and confirm the vendor has BAAs with each of them.",
+            "Search the OCR breach portal for reports affecting 500 or more individuals and the HHS resolution agreements page for the vendor's name, and ask the vendor to explain any entries."
+          ],
+          "redFlags": [
+            "The vendor claims to be \"HIPAA certified\" or \"HHS approved\". HHS does not certify HIPAA compliance or recognize private certifications.",
+            "The vendor will store or process your ePHI but refuses to sign a BAA, or claims the conduit exception. HHS limits that exception to entities that only transmit PHI, with at most temporary storage.",
+            "The vendor cannot produce a dated risk analysis, or the latest one predates major changes to the systems in scope.",
+            "The vendor treats addressable implementation specifications as optional and has no documented rationale or alternative measure.",
+            "The BAA omits security incident reporting or subcontractor flow-down, or sets a breach notice period longer than 60 days from discovery.",
+            "The vendor does not disclose a breach that appears on the OCR breach portal, or an open resolution agreement or corrective action plan."
+          ]
+        },
+        "faqs": [
+          {
+            "question": "Is there an official HIPAA certification?",
+            "answer": "No. HHS states that no HIPAA standard requires an organization to certify compliance, and HHS does not endorse or recognize private certifications regarding the Security Rule. A third-party certification also does not stop HHS from later finding a violation."
+          },
+          {
+            "question": "Are vendors directly liable under HIPAA, or only through the contract?",
+            "answer": "Both. Since the HITECH Act and the 2013 Omnibus Final Rule, business associates are directly liable for Security Rule compliance and certain Privacy Rule and breach notification requirements. They are also contractually liable under the BAA."
+          },
+          {
+            "question": "Does a vendor that only stores encrypted ePHI need a BAA?",
+            "answer": "Yes. HHS guidance states that a cloud service provider that maintains ePHI is a business associate even if it stores only encrypted data and has no decryption key. The parties can allocate specific Security Rule controls between them in the BAA and their risk management plans."
+          },
+          {
+            "question": "What does \"addressable\" mean in the Security Rule?",
+            "answer": "Addressable does not mean optional. The regulated entity must implement the specification if it is reasonable and appropriate, or document why it is not and adopt an equivalent alternative measure where reasonable (45 CFR 164.306(d))."
+          },
+          {
+            "question": "How quickly must a business associate report a breach?",
+            "answer": "Without unreasonable delay and no later than 60 days from discovery of a breach of unsecured PHI (45 CFR 164.410). The BAA can set a shorter deadline, and covered entities commonly do."
+          },
+          {
+            "question": "Has the Security Rule been updated?",
+            "answer": "OCR issued a proposed rule on 2024-12-27, published in the Federal Register on 2025-01-06, to modify the Security Rule. HHS states that the current Security Rule remains in effect during the rulemaking, so vendors should be assessed against the rule as codified today."
+          }
+        ]
+      }
     },
     {
       "id": "hitrust",
@@ -1270,6 +1553,30 @@
           "claim": "The official regulation establishes territorial scope, controller and processor duties, data-subject rights, accountability, security, and supervisory enforcement.",
           "retrievedAt": "2026-11-27",
           "primary": true
+        },
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32016R0679",
+          "claim": "EUR-Lex document information for Regulation (EU) 2016/679 lists three corrigenda, Commission amendment proposals 52025PC0501 and 52025PC0837, and no adopted amending act.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+          "claim": "The Commission adopts adequacy decisions under Article 45 GDPR, lists recognised countries including the United States for organizations participating in the EU-US Data Privacy Framework, and periodically reviews decisions (reports of 4 April 2023, 15 January 2024, 9 October 2024).",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en",
+          "claim": "On 4 June 2021 the Commission issued modernised standard contractual clauses under the GDPR for transfers to controllers or processors outside the EU/EEA.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.edpb.europa.eu/our-work-tools/accountability-tools/certification-mechanisms-seals-and-marks_en",
+          "claim": "The EDPB register lists certification mechanisms, seals, and marks approved after an EDPB opinion under Article 42(5) and 42(8) GDPR, and approved accreditation requirements for certification bodies under Article 43(3).",
+          "retrievedAt": "2026-11-27",
+          "primary": true
         }
       ],
       "monitor": [
@@ -1290,7 +1597,174 @@
       ],
       "published": true,
       "needsReview": false,
-      "fieldNeedsReview": {}
+      "fieldNeedsReview": {},
+      "details": {
+        "overview": [
+          "The General Data Protection Regulation is Regulation (EU) 2016/679 of the European Parliament and of the Council, adopted on 27 April 2016 and published in the Official Journal on 4 May 2016 (OJ L 119). It repealed Directive 95/46/EC and has applied since 25 May 2018 (Article 99). As a regulation, it is binding in its entirety and directly applicable in all Member States, so there is no national transposition step.",
+          "The GDPR sets rules for processing personal data and for the free movement of that data. It assigns duties to controllers, who determine the purposes and means of processing, and to processors, who process personal data on a controller's behalf. National supervisory authorities enforce it, and the European Data Protection Board (EDPB) coordinates consistent application across Member States.",
+          "There is no official \"GDPR certification\" that covers an organization's whole compliance position. Article 42 provides for voluntary certification mechanisms, seals, and marks, approved by a supervisory authority or the EDPB, and Article 42(4) states that certification does not reduce the controller's or processor's responsibility for compliance. In vendor review, buyers assess a vendor mainly through its data processing agreement under Article 28, its subprocessor list, its transfer mechanism, and its security measures under Article 32."
+        ],
+        "scope": {
+          "intro": "Articles 2 and 3 set the material and territorial scope.",
+          "items": [
+            {
+              "name": "Material scope",
+              "description": "The GDPR applies to processing of personal data wholly or partly by automated means, and to manual processing of personal data that form part of a filing system or are intended to (Article 2(1)). It does not apply to purely personal or household activity, to activities outside the scope of Union law, or to law-enforcement processing by competent authorities, which Directive (EU) 2016/680 covers (Article 2(2))."
+            },
+            {
+              "name": "Establishment in the Union",
+              "description": "The GDPR applies to processing in the context of the activities of an establishment of a controller or processor in the Union, regardless of whether the processing itself takes place in the Union (Article 3(1))."
+            },
+            {
+              "name": "Targeting from outside the Union",
+              "description": "A controller or processor not established in the Union is in scope when it processes personal data of data subjects in the Union in connection with offering them goods or services, paid or free, or monitoring their behaviour in the Union (Article 3(2))."
+            },
+            {
+              "name": "EU representative",
+              "description": "A controller or processor caught by Article 3(2) must designate a representative in writing in a Member State where the relevant data subjects are (Article 27(1) and (3)). Article 27(2) exempts occasional, low-risk processing that does not involve large-scale special-category or criminal-offence data, and public authorities."
+            },
+            {
+              "name": "Controllers and processors",
+              "description": "Controllers carry the accountability duty under Article 5(2) and Article 24. Processors have direct duties under the GDPR, including Article 28 contract terms, Article 30(2) records, Article 32 security, and notifying the controller of a personal data breach without undue delay (Article 33(2))."
+            }
+          ]
+        },
+        "process": [
+          {
+            "title": "Map processing and roles",
+            "description": "The organization inventories its processing activities and decides, for each one, whether it acts as controller, joint controller, or processor. Legal and privacy staff confirm whether Article 3(2) applies and whether an EU representative is needed under Article 27."
+          },
+          {
+            "title": "Set lawful bases and notices",
+            "description": "The controller records a lawful basis under Article 6 for each purpose, plus an Article 9 condition for special-category data. It publishes the information required by Articles 13 and 14 in its privacy notices."
+          },
+          {
+            "title": "Build the record of processing",
+            "description": "The controller keeps an Article 30(1) record, and a processor keeps an Article 30(2) record of the categories of processing it carries out for each controller. Article 30(5) exempts organizations with fewer than 250 employees only where the processing is occasional, unlikely to result in a risk, and excludes special-category and criminal-offence data."
+          },
+          {
+            "title": "Assess risk and appoint a DPO",
+            "description": "The controller carries out a data protection impact assessment before processing that is likely to result in a high risk (Article 35). Controllers and processors designate a data protection officer where Article 37(1) requires one, for example where core activities involve large-scale regular and systematic monitoring."
+          },
+          {
+            "title": "Contract with processors",
+            "description": "The controller signs a contract or other legal act with each processor containing the Article 28(3) terms. Each processor flows the same obligations down to any subprocessor it engages with the controller's authorization (Article 28(2) and (4))."
+          },
+          {
+            "title": "Put transfer safeguards in place",
+            "description": "Before transferring personal data outside the Union, the exporter relies on an adequacy decision under Article 45 or an Article 46 safeguard such as standard contractual clauses or binding corporate rules. Article 49 derogations cover specific situations only."
+          },
+          {
+            "title": "Run security and breach response",
+            "description": "Controllers and processors implement Article 32 technical and organisational measures. The controller notifies the competent supervisory authority of a personal data breach within 72 hours where feasible (Article 33) and informs data subjects without undue delay when the breach is likely to result in a high risk (Article 34)."
+          }
+        ],
+        "maintenance": [
+          "GDPR obligations do not expire and there is no renewal cycle. Article 24(1) requires the controller to review and update its technical and organisational measures where necessary.",
+          "Records under Article 30, DPIAs under Article 35, and the internal breach log under Article 33(5) need updating when processing changes. Article 35(11) requires the controller to review whether processing still matches the DPIA, at least when the risk changes.",
+          "Processors must inform the controller of intended additions or replacements of subprocessors under a general written authorization, giving the controller the opportunity to object (Article 28(2)).",
+          "Transfer mechanisms change over time. The Commission periodically reviews adequacy decisions and published review reports on 4 April 2023 (Japan), 15 January 2024 (the eleven decisions adopted under Directive 95/46/EC), and 9 October 2024 (EU-US Data Privacy Framework).",
+          "As of 2026-11-27, EUR-Lex lists three corrigenda to the regulation and two Commission amendment proposals (COM(2025) 501 and COM(2025) 837), with no adopted amending act. Reviewers should check EUR-Lex for the current text before citing article wording."
+        ],
+        "requirements": {
+          "intro": "These are the obligations vendor reviewers ask about most, named by article.",
+          "items": [
+            {
+              "name": "Article 5 principles",
+              "description": "Lawfulness, fairness and transparency; purpose limitation; data minimisation; accuracy; storage limitation; and integrity and confidentiality. Article 5(2) makes the controller responsible for, and able to demonstrate, compliance with them (accountability)."
+            },
+            {
+              "name": "Lawful basis and consent",
+              "description": "Article 6 lists the lawful bases for processing, and Article 7 sets conditions for consent. Article 9 prohibits processing special categories of data unless an Article 9(2) condition applies."
+            },
+            {
+              "name": "Data subject rights",
+              "description": "Articles 12 to 22 cover transparency, access, rectification, erasure, restriction, portability, objection, and automated decision-making. The controller must act on a request within one month of receipt, extendable by two further months where necessary (Article 12(3))."
+            },
+            {
+              "name": "Data protection by design",
+              "description": "Article 25 requires the controller to build data protection principles into processing when it determines the means and at the time of processing, and to process only the data necessary for each purpose by default."
+            },
+            {
+              "name": "Processor contracts",
+              "description": "Article 28(3) lists the mandatory contract terms: documented instructions, confidentiality, Article 32 security, subprocessor conditions, assistance with rights requests and Articles 32 to 36, deletion or return at end of service, and audit cooperation."
+            },
+            {
+              "name": "Records of processing",
+              "description": "Article 30 sets the content of the controller's and processor's records. Both must make the records available to the supervisory authority on request (Article 30(4))."
+            },
+            {
+              "name": "Security of processing",
+              "description": "Article 32 requires technical and organisational measures appropriate to the risk, including as appropriate pseudonymisation and encryption, confidentiality, integrity, availability and resilience, timely restoration, and regular testing of the measures' effectiveness."
+            },
+            {
+              "name": "Breach notification",
+              "description": "Article 33 requires notification to the supervisory authority without undue delay and, where feasible, within 72 hours of awareness, unless the breach is unlikely to result in a risk. Article 34 requires communication to data subjects when the breach is likely to result in a high risk."
+            },
+            {
+              "name": "DPIA and DPO",
+              "description": "Article 35 requires a DPIA before high-risk processing, and Article 36 requires prior consultation with the supervisory authority where residual high risk remains. Article 37 sets when a data protection officer must be designated."
+            },
+            {
+              "name": "International transfers",
+              "description": "Chapter V (Articles 44 to 49) permits transfers outside the Union on the basis of an adequacy decision (Article 45), appropriate safeguards such as standard contractual clauses or binding corporate rules (Articles 46 and 47), or specific derogations (Article 49)."
+            }
+          ]
+        },
+        "enforcement": [
+          "Each Member State's independent supervisory authority enforces the GDPR. For cross-border processing, the authority of the controller's or processor's main establishment acts as lead supervisory authority (Article 56(1)) under the cooperation procedure in Article 60. The EDPB, composed of the head of one supervisory authority per Member State and the European Data Protection Supervisor (Article 68(3)), issues guidelines and binding decisions in disputes.",
+          "Article 58 gives supervisory authorities investigative powers, including data protection audits and access to premises, and corrective powers, including orders, a temporary or definitive limitation or ban on processing, and suspension of data flows to a recipient in a third country.",
+          "Under Article 83(4), infringements of controller and processor obligations in Articles 8, 11, 25 to 39, 42, and 43 carry administrative fines up to EUR 10 000 000 or, for an undertaking, up to 2% of total worldwide annual turnover of the preceding financial year, whichever is higher.",
+          "Under Article 83(5) and (6), infringements of the basic principles and consent conditions (Articles 5, 6, 7, and 9), data subject rights (Articles 12 to 22), transfer rules (Articles 44 to 49), and non-compliance with a supervisory authority order carry fines up to EUR 20 000 000 or up to 4% of total worldwide annual turnover of the preceding financial year, whichever is higher.",
+          "Data subjects can lodge a complaint with a supervisory authority (Article 77) and bring court proceedings against a controller or processor (Article 79). Any person who has suffered material or non-material damage from an infringement has a right to compensation (Article 82). Member States set other penalties for infringements not covered by Article 83 (Article 84)."
+        ],
+        "dueDiligence": {
+          "request": [
+            "A data processing agreement and check that it contains every Article 28(3) term, including documented instructions, subprocessor authorization and objection rights, assistance with rights requests, deletion or return at end of service, and audit rights.",
+            "The current subprocessor list with each subprocessor's location and function, and the notice mechanism the vendor uses for changes under Article 28(2).",
+            "The transfer mechanism for each country outside the EEA where data is processed or accessed: the adequacy decision relied on, or the executed standard contractual clauses with the correct module, plus any binding corporate rules approval.",
+            "A description of the Article 32 security measures for the in-scope service, and any independent audit reports that cover the same systems.",
+            "The vendor's breach notification commitment to the controller, including timing, content, and contact point, so the controller can meet its own 72-hour deadline under Article 33.",
+            "If the vendor is outside the Union and subject to Article 3(2), the name and contact details of its Article 27 representative. Where Article 37 applies, the data protection officer's contact details.",
+            "Where the vendor claims a GDPR certification, the scheme name, the approving supervisory authority or EDPB opinion, the certification body, the target of evaluation, and the expiry date. Check the scheme against the EDPB register."
+          ],
+          "redFlags": [
+            "The vendor calls itself \"GDPR certified\" without naming an Article 42 scheme listed in the EDPB register.",
+            "The data processing agreement allows the vendor to process data for its own purposes or omits Article 28(3) terms such as audit cooperation or deletion at end of service.",
+            "The subprocessor list is missing, not dated, or gives no locations, or the agreement has no way to object to new subprocessors.",
+            "Data is transferred to a third country with no adequacy decision and no executed standard contractual clauses or other Article 46 safeguard.",
+            "The vendor relies on the EU-US Data Privacy Framework but the recipient is not a participating organization.",
+            "Breach notification to the controller is promised only \"as soon as commercially reasonable\" with no defined trigger or content.",
+            "The vendor cannot say whether it acts as controller or processor for the service data."
+          ]
+        },
+        "faqs": [
+          {
+            "question": "Is there an official GDPR certificate a vendor can show us?",
+            "answer": "No single certificate covers GDPR compliance. Article 42 schemes are voluntary, cover a defined target of evaluation, and do not reduce the holder's responsibility for compliance (Article 42(4))."
+          },
+          {
+            "question": "Does the GDPR apply to a vendor with no EU office?",
+            "answer": "Yes, when the vendor offers goods or services to data subjects in the Union or monitors their behaviour there (Article 3(2)). It also applies to the vendor as a processor where it processes in the context of a controller's EU establishment."
+          },
+          {
+            "question": "How fast must a processor tell us about a breach?",
+            "answer": "Article 33(2) requires the processor to notify the controller without undue delay after becoming aware of a personal data breach. The GDPR sets no fixed hour count for processors, so buyers usually set one in the data processing agreement."
+          },
+          {
+            "question": "Which transfer tools are available for sending data outside the EU?",
+            "answer": "An adequacy decision under Article 45, or appropriate safeguards under Article 46 such as the standard contractual clauses the Commission issued on 4 June 2021 or binding corporate rules approved under Article 47. Article 49 derogations apply only in specific situations."
+          },
+          {
+            "question": "What is the maximum GDPR fine?",
+            "answer": "Up to EUR 20 000 000 or 4% of total worldwide annual turnover of the preceding financial year, whichever is higher, for the infringements listed in Article 83(5) and (6). Lower-tier infringements under Article 83(4) carry up to EUR 10 000 000 or 2%."
+          },
+          {
+            "question": "Do small companies need a record of processing activities?",
+            "answer": "The Article 30(5) exemption for organizations with fewer than 250 employees is narrow. It does not apply if the processing is likely to result in a risk, is not occasional, or includes special-category or criminal-offence data."
+          }
+        ]
+      }
     },
     {
       "id": "ccpa",
@@ -1822,7 +2296,7 @@
       "status": "active",
       "owner": {
         "name": "Australian Signals Directorate",
-        "url": "https://www.cyber.gov.au/business-government/assess-and-improve-your-cyber-security/irap"
+        "url": "https://www.cyber.gov.au/irap"
       },
       "issuedBy": [
         "ASD-endorsed IRAP assessor provides an assessment; the Australian government does not certify products through IRAP"
@@ -1843,7 +2317,7 @@
       "typicalTimeline": null,
       "validity": {
         "termMonths": null,
-        "basis": "IRAP is an assessment process; the authorizing entity determines currency and reassessment needs."
+        "basis": "IRAP is an assessment, not a certificate. For cloud service providers, ISM-1570 and PSPF requirement 0109 call for an IRAP assessment at least every 24 months against the latest ISM release. ISM-1793 sets the same cadence for managed service providers. Authorising officers may set shorter terms."
       },
       "verification": {
         "publicRegistry": null,
@@ -1867,15 +2341,63 @@
       "summary": "An Australian government program of endorsed assessors who independently assess systems against government security requirements.",
       "sources": [
         {
-          "url": "https://www.cyber.gov.au/business-government/assess-and-improve-your-cyber-security/irap",
+          "url": "https://www.cyber.gov.au/irap",
           "claim": "The Australian Signals Directorate states that IRAP assessors independently assess security, and that ASD does not certify, endorse, or accredit cloud services through IRAP.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.cyber.gov.au/sites/default/files/2026-05/IRAP%20Policy%20&%20Procedures%202026.pdf",
+          "claim": "IRAP policy and procedures (June 2026): only ASD-endorsed assessors conduct IRAP assessments; assessor prerequisites, NV1 clearance, 80% exam pass mark, IRAP certificate and registration number; Assessment Record and Conflict of Interest declaration seven business days before an engagement; 24-month membership renewal; ASD quality assurance access to reports and controls matrix; minimum deliverables of report plus controls matrix; ASD does not accredit, certify, endorse or register any system; PSPF Table 21 and requirement 0043 obligations; ASD maintains the public assessor list and does not recommend assessors.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.cyber.gov.au/sites/default/files/2024-08/IRAP%20consumer%20guide.pdf",
+          "claim": "IRAP consumer guide (July 2025): PSPF Table 21 assessor and authorising officer matrix; PSPF requirement 0109 24-month assessment for cloud service providers; entity assessor versus IRAP assessor; independence rules; four assessment stages; six control assessment outcomes; report contents and templates; authorisation package; layered multi-provider model; approved marketing wording and prohibited claims; cover letter alone is insufficient.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.cyber.gov.au/irap/irap-consumer-guide",
+          "claim": "Any entity can engage an IRAP assessor; outsourced cloud services and gateways must be assessed by an IRAP assessor; customers must not define favourable outcomes; allow time to re-assess before the current assessment expires; ASD recommends at least three quotes and does not recommend assessors.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.cyber.gov.au/irap/irap-assessors-list",
+          "claim": "ASD publishes the list of ASD-endorsed IRAP assessors.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.cyber.gov.au/irap/irap-resources",
+          "claim": "ASD lists current IRAP documents, including the Common Assessment Framework (April 2026), Quality Assurance Framework (January 2026), IRAP Assessment Report Template, Cloud Security Assessment Report Template and cloud security controls matrix template.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.cyber.gov.au/ism/2026-09",
+          "claim": "The September 2026 ISM, published 2026-09-07, is the current release, with its chapter list of cyber security principles and guidelines; the ISM is not legally binding unless legislation or lawful authority compels compliance.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.cyber.gov.au/sites/default/files/2026-10/Information%20security%20manual%20%28September%202026%29.pdf",
+          "claim": "ISM September 2026 text: applicability markings NC, OS, P, S and TS; six-step risk management framework; authorisation package contents; ISM-1570 and ISM-1793 24-month IRAP assessment cadence; ISM-1972 and ISM-1967 TOP SECRET assessments by ASD assessors; ISM-1529; ISM-1637 and ISM-1638 outsourced cloud service register; ISM-1526 and ISM-1587.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.cyber.gov.au/ism/archived-ism-releases",
+          "claim": "ASD archives ISM releases from September 2024 to September 2026, released in March, June, September and December.",
           "retrievedAt": "2026-11-27",
           "primary": true
         }
       ],
       "monitor": [
         {
-          "url": "https://www.cyber.gov.au/business-government/assess-and-improve-your-cyber-security/irap",
+          "url": "https://www.cyber.gov.au/irap",
           "type": "standard",
           "frequency": "weekly"
         }
@@ -1886,12 +2408,176 @@
         {
           "date": "2026-11-27",
           "summary": "Initial agent-drafted primary-source reference published.",
-          "source": "https://www.cyber.gov.au/business-government/assess-and-improve-your-cyber-security/irap"
+          "source": "https://www.cyber.gov.au/irap"
         }
       ],
       "published": true,
-      "needsReview": false,
-      "fieldNeedsReview": {}
+      "needsReview": true,
+      "fieldNeedsReview": {
+        "/details/faqs": "The IRAP policy and procedures (June 2026) lists Category B qualifications as CISA, PCI QSA and CRISC, while the How to become an IRAP Assessor page also lists GSNA and ISO 27001 Lead Auditor until 2026-12-31. The FAQ avoids naming qualifications, but a reviewer should confirm which list ASD treats as authoritative. The IRAP resources page also labels the policy 'November 2026' while the PDF it links to says 'Last updated: June 2026'."
+      },
+      "details": {
+        "overview": [
+          "The Infosec Registered Assessors Program (IRAP) is run by the Australian Signals Directorate (ASD). ASD endorses individual cyber security professionals as IRAP assessors, and those assessors perform independent security assessments of systems against the Information Security Manual (ISM) and the Protective Security Policy Framework (PSPF). IRAP assessors are not ASD employees or contractors, and IRAP assessments can only be conducted by ASD-endorsed IRAP assessors.",
+          "IRAP does not produce a certificate. ASD states that it does not accredit, certify, endorse or register any system under IRAP. The output is an IRAP assessment report plus a security controls matrix, which an authorising officer uses to decide whether to accept the residual risk and authorise the system to operate.",
+          "The PSPF, owned by the Department of Home Affairs, drives most market demand. PSPF Table 21 requires OFFICIAL, OFFICIAL: Sensitive, PROTECTED and SECRET outsourced IT and cloud services to be IRAP-assessed before they process or store government data, and PSPF requirement 0109 requires cloud service providers to have had an IRAP assessment within the previous 24 months against the latest ISM. Cloud and SaaS vendors selling to Australian Government entities therefore share their report and controls matrix with prospective government customers, and ASD strongly encourages that sharing.",
+          "Any organisation can engage an IRAP assessor, including commercial entities with no government customers. ASD publishes the list of current IRAP assessors but does not recommend specific assessors or take part in commercial arrangements between assessors and clients."
+        ],
+        "scope": {
+          "intro": "IRAP assessors assess systems and services handling information classified SECRET and below.",
+          "items": [
+            {
+              "name": "Outsourced cloud services",
+              "description": "Cloud service providers and their cloud services. Under the PSPF and the IRAP consumer guide, outsourced cloud services used by government at OFFICIAL to SECRET must be assessed by an IRAP assessor rather than an entity assessor."
+            },
+            {
+              "name": "Gateways",
+              "description": "Commercial and government gateways. ASD states these must be assessed by an IRAP assessor."
+            },
+            {
+              "name": "Managed services",
+              "description": "Managed service providers and their managed services. ISM-1793 calls for an IRAP assessment of non-classified to SECRET managed services at least every 24 months."
+            },
+            {
+              "name": "Government systems and GovLINK",
+              "description": "On-premises ICT systems, specialised government network connections and GovLINK. For on-premises systems at SECRET and below, the PSPF allows either an entity assessor or an IRAP assessor."
+            },
+            {
+              "name": "Out of scope: TOP SECRET",
+              "description": "TOP SECRET systems, including sensitive compartmented information systems and TOP SECRET cloud services, are assessed by ASD assessors or their delegates, not by IRAP assessors."
+            }
+          ]
+        },
+        "levels": {
+          "intro": "IRAP has no tiers of its own. Scope is set by the classification of the information the system handles, using the ISM applicability markings.",
+          "items": [
+            {
+              "name": "NC (non-classified)",
+              "description": "ISM controls marked NC apply to non-classified systems, including both government and non-government systems."
+            },
+            {
+              "name": "OS (OFFICIAL: Sensitive)",
+              "description": "ISM controls marked OS apply to systems handling OFFICIAL: Sensitive information."
+            },
+            {
+              "name": "P (PROTECTED)",
+              "description": "ISM controls marked P apply to PROTECTED systems. ASD's sample marketing wording refers to completing an IRAP assessment against the ISM's PROTECTED level controls."
+            },
+            {
+              "name": "S (SECRET)",
+              "description": "ISM controls marked S apply to SECRET systems. SECRET outsourced cloud services must be community or private clouds under ISM-1529."
+            },
+            {
+              "name": "TS (TOP SECRET)",
+              "description": "TOP SECRET systems sit outside IRAP. ASD assessors or their delegates perform the security control assessment, and Director-General ASD or a delegate grants the authorisation to operate."
+            }
+          ]
+        },
+        "process": [
+          {
+            "title": "Select and engage an assessor",
+            "description": "The system owner or service provider picks an assessor from ASD's IRAP assessors list and agrees a defined scope and deliverables. ASD recommends seeking at least three quotes, and the customer must not define favourable outcomes in advance."
+          },
+          {
+            "title": "Register the engagement with ASD",
+            "description": "Each IRAP assessor on the engagement submits an Assessment Record and a Conflict of Interest declaration through the ACSC Partner Portal at least seven business days before the assessment starts. The assessment must not proceed if ASD advises that proposed conflict mitigations are not satisfactory."
+          },
+          {
+            "title": "Stage 1: plan and prepare",
+            "description": "The IRAP assessor plans the assessment and the assessed entity gathers documentation such as the system security plan and annex, incident response plan, continuous monitoring plan and policies. The consumer guide Appendix B gives a baseline preparation checklist."
+          },
+          {
+            "title": "Stage 2: define the assessment boundary",
+            "description": "The IRAP assessor works with the assessed entity to define the scope of the assessment and identify the assets included. The boundary determines which services a vendor can later name in its marketing."
+          },
+          {
+            "title": "Stage 3: assess the controls",
+            "description": "The IRAP assessor tests the applicable ISM controls and records each as Effective, Ineffective, Alternate Control, Not Assessed, Not Applicable or No Visibility. The IRAP Common Assessment Framework sets the methodology."
+          },
+          {
+            "title": "Stage 4: produce the report and matrix",
+            "description": "The IRAP assessor issues the IRAP assessment report, using the Cloud Security Assessment Report Template or the IRAP Assessment Report Template, with the assessment controls matrix as an annex. The assessor does not recommend whether to authorise the system."
+          },
+          {
+            "title": "Authorising officer decision",
+            "description": "The consuming entity's authorising officer reviews the authorisation package and decides whether to accept the residual risk and grant an authorisation to operate. The officer can grant it with constraints, such as limited functionality or an expiry date, or deny it."
+          }
+        ],
+        "maintenance": [
+          "ISM-1570 calls for outsourced cloud service providers and their non-classified to SECRET cloud services to undergo an IRAP assessment at least every 24 months, using the latest ISM release available before the assessment begins. ISM-1793 sets the same 24-month cadence for managed service providers.",
+          "PSPF requirement 0109 requires entities to use cloud service providers that have had an IRAP assessment within the previous 24 months against the latest ISM.",
+          "The ISM says follow-up assessments should focus on new services and on ISM or security-related system changes since the previous assessment. ASD has published ISM releases in March, June, September and December, and the current release is September 2026.",
+          "ASD advises customers re-assessing a system to allow enough time to complete the new assessment before the current one expires.",
+          "Between assessments, ISM-1526 calls for system owners to continuously monitor each system, and ISM-1587 calls for them to report each system's security status to its authorising officer at least annually.",
+          "Assessor endorsement is separate from the system assessment. IRAP membership renews on a rolling 24-month cycle, and ASD can request any IRAP report and controls matrix for quality assurance review."
+        ],
+        "requirements": {
+          "intro": "IRAP assessors assess against the ISM and the PSPF. These are the parts a reviewer most often needs.",
+          "items": [
+            {
+              "name": "ISM cyber security guidelines",
+              "description": "The September 2026 ISM contains cyber security principles plus guidelines covering cyber security roles, incidents, procurement and outsourcing, documentation, physical and personnel security, communications infrastructure and systems, enterprise mobility, evaluated products, IT equipment, media, system hardening, system access, system management, security assurance, software development, database systems, email, networking, cryptography, gateways and data transfers. Each control carries an ISM number and applicability markings."
+            },
+            {
+              "name": "Six-step risk management framework",
+              "description": "The ISM frames system authorisation in six steps: define the system, select controls, implement controls, assess controls, authorise the system and monitor the system. An IRAP assessment is the assess step."
+            },
+            {
+              "name": "Authorisation package",
+              "description": "The ISM lists the system security plan, cyber security incident response plan, change and configuration management plan, continuous monitoring plan, security assessment report and plan of action and milestones. The IRAP consumer guide says the package should be made available to other entities considering the service."
+            },
+            {
+              "name": "Outsourced service controls",
+              "description": "ISM-1637 and ISM-1638 call for an outsourced cloud service register that records, for each service, the data classification and the due date for the next security control assessment. ISM-1570 sets the 24-month IRAP assessment cadence for cloud service providers."
+            }
+          ]
+        },
+        "dueDiligence": {
+          "request": [
+            "Ask for the full IRAP assessment report and the security controls matrix. ASD says an assessment consists of, at a minimum, both documents, and that a cover letter alone does not give a consumer enough information.",
+            "Check the assessment boundary and the list of named services, and confirm the service you are buying is inside it.",
+            "Check the assessment completion date and the ISM release used. For a cloud service, the assessment should be no older than 24 months and use the latest ISM release available when it began.",
+            "Check which classification level the assessment targeted, for example OFFICIAL: Sensitive or PROTECTED controls, and compare it with the data you will put in the service.",
+            "Read every control marked Ineffective, Not Assessed or No Visibility, the recommendations, and any plan of action and milestones. ASD notes that IRAP assessments generally do not cover every ISM control.",
+            "Record the IRAP assessor's name and IRAP registration number, and check the assessor against ASD's IRAP assessors list.",
+            "For a SaaS product on a third-party cloud platform, request the platform's IRAP report as well, and check that the SaaS report references key considerations from the infrastructure layer."
+          ],
+          "redFlags": [
+            "Claims such as \"IRAP certified\", \"ASD certified\", \"IRAP accredited\" or \"PROTECTED certified\". ASD calls these a misrepresentation of IRAP's role.",
+            "The vendor offers only a letter of completion or summary and refuses to share the report and controls matrix under appropriate confidentiality terms.",
+            "A marketing claim of an IRAP assessment that does not name the specific services assessed.",
+            "An assessment completed more than 24 months ago, or against an ISM release that was already superseded when the assessment started.",
+            "The assessor helped design the system, wrote its documentation, ran the initial gap assessment, or is a permanent employee of the vendor. ASD says such a person is acting as an entity assessor, not an IRAP assessor.",
+            "A large number of controls marked Not Assessed or No Visibility without an explanation in the report."
+          ]
+        },
+        "faqs": [
+          {
+            "question": "Is IRAP a certification?",
+            "answer": "No. ASD does not accredit, certify, endorse or register systems under IRAP, and a completed assessment does not mean the system is compliant or approved by ASD. The correct claim is that an organisation has completed an IRAP assessment for named services against a stated ISM level."
+          },
+          {
+            "question": "How long is an IRAP assessment current?",
+            "answer": "There is no fixed certificate term, but ISM-1570 and PSPF requirement 0109 set a 24-month cadence for cloud service providers, and ISM-1793 sets the same for managed service providers. The authorising officer can still require more frequent assessment or place an expiry on its authorisation to operate."
+          },
+          {
+            "question": "Who can be an IRAP assessor?",
+            "answer": "An Australian citizen who holds at least an NV1 security clearance, has at least five years of relevant security experience using the ISM and PSPF, holds one Category A and one Category B qualification, and passes the IRAP training course, including an exam with an 80% pass mark. ASD then issues an IRAP certificate and registration number."
+          },
+          {
+            "question": "Does an IRAP-assessed cloud platform cover the SaaS product built on it?",
+            "answer": "No. The consumer guide describes a layered model: the infrastructure provider, the SaaS provider and the consuming organisation each need an assessment covering their own responsibilities. The SaaS report should reference the infrastructure report rather than rely on it."
+          },
+          {
+            "question": "What is the difference between an IRAP assessor and an entity assessor?",
+            "answer": "An entity assessor is employed or contracted by the organisation and follows its internal procedures, with no mandatory skills requirements. An IRAP assessor is ASD-endorsed and must meet IRAP independence, conflict of interest and methodology requirements. Outsourced cloud services and gateways used by government must be assessed by an IRAP assessor."
+          },
+          {
+            "question": "Do commercial buyers need IRAP?",
+            "answer": "IRAP is required by the PSPF for Australian Government consumption of outsourced IT and cloud services, not by law for private buyers. ASD states any entity can engage an IRAP assessor, and commercial buyers can request a vendor's report as evidence."
+          }
+        ]
+      }
     },
     {
       "id": "c5",
@@ -2296,6 +2982,48 @@
           "claim": "NIST publishes CSF 2.0 as voluntary guidance for managing cybersecurity risk and identifies its six functions; NIST does not certify organizations to the CSF.",
           "retrievedAt": "2026-11-27",
           "primary": true
+        },
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+          "claim": "CSF 2.0 (CSWP 29, 2024-02-26): components (Core, Organizational Profiles, Tiers); former title; six Functions and their definitions; 22 Categories and 106 Subcategories in Appendix A; scope across IT, IoT, OT, cloud, mobile, and AI; five Organizational Profile steps; Community Profiles; Tier definitions in Appendix B; Informative References and Implementation Examples; online resources updated more frequently than the document.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final",
+          "claim": "CSWP 29 publication record: final published 2024-02-26, draft 2023-08-08; the CSF does not prescribe how outcomes are achieved; CSF 1.1 to 2.0 Core transition resources.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.nist.gov/cyberframework/faqs",
+          "claim": "NIST does not offer certifications or endorsements of CSF implementations and has no plans for a conformity assessment program; NIST is not a regulator and EO 13800 made the CSF mandatory for federal agencies; consultants are not required and NIST does not recommend assessors; Implementation Examples are not a baseline of required actions; CSF 1.1 to 2.0 Category changes; CSF versus SP 800-53 and SP 800-171; Core applies to assets operated by third parties; graphic use must not imply endorsement.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.nist.gov/cyberframework/profiles",
+          "claim": "NIST provides a spreadsheet Organizational Profile template for Current and Target Profiles and lists published CSF 2.0 Community Profiles.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://www.nist.gov/news-events/news/2024/02/nist-releases-version-20-landmark-cybersecurity-framework",
+          "claim": "NIST first released the CSF in 2014 following a presidential Executive Order; CSF 2.0 expanded scope beyond critical infrastructure to all organizations and added the Govern Function.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+          "claim": "SP 800-53 Rev. 5 is a catalog of security and privacy controls for information systems and organizations; NIST cautions not to assume equivalency based solely on mapping and crosswalk relationship tables.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://csrc.nist.gov/pubs/sp/800/171/r3/final",
+          "claim": "SP 800-171 Rev. 3 (May 2024) provides federal agencies with recommended security requirements for protecting the confidentiality of CUI in nonfederal systems, intended for use in contracts and agreements with nonfederal organizations.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
         }
       ],
       "monitor": [
@@ -2318,6 +3046,172 @@
       "needsReview": true,
       "fieldNeedsReview": {
         "/aliases": "A bare NIST label can refer to CSF, SP 800-53, SP 800-171, or another publication and must remain flagged during company-label normalization."
+      },
+      "details": {
+        "overview": [
+          "The NIST Cybersecurity Framework (CSF) 2.0 is a taxonomy of high-level cybersecurity outcomes published by the National Institute of Standards and Technology as NIST Cybersecurity White Paper (CSWP) 29 on 2024-02-26. NIST first released the CSF in 2014 following a presidential Executive Order. Before version 2.0 it was titled \"Framework for Improving Critical Infrastructure Cybersecurity\", and version 2.0 widened the stated audience from critical infrastructure to organizations of any size, sector, or maturity.",
+          "The CSF describes outcomes and does not prescribe how to achieve them. It has three components: the CSF Core (Functions, Categories, and Subcategories), Organizational Profiles that describe current and target posture, and Tiers that characterize the rigor of risk governance and management practices. NIST publishes Informative References, Implementation Examples, and Quick-Start Guides online as separate resources that it can update more often than the framework document.",
+          "NIST is not a regulator, and most organizations use the CSF voluntarily. Executive Order 13800 made the framework mandatory for U.S. federal agencies, and NIST notes that some companies require the CSF of their customers or supply chain. NIST does not certify or endorse CSF implementations and has no plans for a conformity assessment program.",
+          "In vendor review, a CSF claim is a statement about how a vendor organizes its security program, not an audited result. NIST states that an organization can use a Current Profile to communicate its capabilities to prospective customers and a Target Profile to express requirements to suppliers. CSF 2.0 also added the Cybersecurity Supply Chain Risk Management Category (GV.SC), which buyers can use as evaluation criteria for providers."
+        ],
+        "scope": {
+          "intro": "NIST states that the Functions, Categories, and Subcategories apply to all information and communications technology an organization uses.",
+          "items": [
+            {
+              "name": "Technology types",
+              "description": "The Core applies to information technology (IT), the Internet of Things (IoT), and operational technology (OT). It also applies to cloud, mobile, and artificial intelligence environments."
+            },
+            {
+              "name": "Organization types",
+              "description": "NIST wrote CSF 2.0 for industry, government, academia, and nonprofit organizations of any size or program maturity. Its outcomes are sector-, country-, and technology-neutral."
+            },
+            {
+              "name": "Third-party operated assets",
+              "description": "NIST states the Core applies whether an organization operates its own assets or another party operates them as a service. The GV.SC Category covers supplier risk across the relationship, including after it ends (GV.SC-10)."
+            },
+            {
+              "name": "Core size",
+              "description": "The CSF 2.0 Core in Appendix A of CSWP 29 contains 6 Functions, 22 Categories, and 106 Subcategories. Subcategory numbering has intentional gaps where CSF 1.1 Subcategories were relocated."
+            },
+            {
+              "name": "Profile scope",
+              "description": "Each Organizational Profile has its own documented scope. NIST gives examples ranging from an entire organization to only its financial systems or a single threat such as ransomware."
+            }
+          ]
+        },
+        "levels": {
+          "intro": "CSF Tiers characterize the rigor of an organization's cybersecurity risk governance and management practices. Using them is optional, and NIST says they should complement an organization's risk methodology rather than replace it.",
+          "items": [
+            {
+              "name": "Tier 1: Partial",
+              "description": "Risk strategy is applied ad hoc and prioritization is not formally based on objectives or the threat environment. The organization is generally unaware of cybersecurity risks from its suppliers and the products and services it uses."
+            },
+            {
+              "name": "Tier 2: Risk Informed",
+              "description": "Management approves risk practices, but they may not be organization-wide policy. The organization is aware of supplier risks but does not act on them consistently or formally."
+            },
+            {
+              "name": "Tier 3: Repeatable",
+              "description": "Risk management practices are formally approved and expressed as policy, and there is an organization-wide approach. Supplier risks are acted on through mechanisms such as written agreements and are monitored and reviewed."
+            },
+            {
+              "name": "Tier 4: Adaptive",
+              "description": "Executives monitor cybersecurity risk in the same context as financial and other organizational risks. The organization adapts practices using lessons learned and predictive indicators and uses real-time or near real-time information on supplier risk."
+            }
+          ]
+        },
+        "process": [
+          {
+            "title": "Scope the Organizational Profile",
+            "description": "The organization documents the facts and assumptions that define what the Profile covers. An organization can keep several Profiles with different scopes."
+          },
+          {
+            "title": "Gather inputs",
+            "description": "The organization collects policies, risk priorities and resources, enterprise risk profiles, business impact analysis registers, applicable requirements and standards, practices and tools, and work roles."
+          },
+          {
+            "title": "Create Current and Target Profiles",
+            "description": "The organization records which Core outcomes it achieves today and how, then selects and prioritizes the outcomes it intends to achieve. NIST suggests a Community Profile as a possible basis for the Target Profile and publishes a spreadsheet Organizational Profile template."
+          },
+          {
+            "title": "Analyze gaps and plan",
+            "description": "The organization compares the Current and Target Profiles and produces a prioritized action plan, such as a risk register, risk detail report, or Plan of Action and Milestones (POA&M)."
+          },
+          {
+            "title": "Implement and update",
+            "description": "Managers and practitioners carry out the action plan and the organization updates its Profiles. NIST states an organization can repeat these steps as often as needed."
+          },
+          {
+            "title": "Optional independent assessment",
+            "description": "Some organizations engage outside experts to implement or assess against the CSF, but NIST states this is not required. NIST does not recommend consultants or assessors and issues no certificate at the end of any assessment."
+          }
+        ],
+        "maintenance": [
+          "There is no certification cycle. NIST frames CSF use as a continuous process in which the organization repeats the Profile steps and updates Current and Target Profiles as requirements, technology, and threats change.",
+          "Under the Govern Function, policy is reviewed and updated to reflect changes in requirements, threats, technology, and mission (GV.PO-02), and risk strategy outcomes are reviewed to adjust direction (GV.OV-01).",
+          "NIST updates the CSF document infrequently and maintains Informative References, Implementation Examples, Quick-Start Guides, and Community Profiles online on their own schedules. NIST publishes a CSF 1.1 to 2.0 crosswalk for organizations converting older Profiles and mappings."
+        ],
+        "requirements": {
+          "intro": "The CSF Core organizes outcomes under six Functions. NIST states the Functions should be addressed concurrently and their order does not imply sequence or importance.",
+          "items": [
+            {
+              "name": "Govern (GV)",
+              "description": "The organization's cybersecurity risk management strategy, expectations, and policy are established, communicated, and monitored. Categories: Organizational Context, Risk Management Strategy, Roles, Responsibilities, and Authorities, Policy, Oversight, and Cybersecurity Supply Chain Risk Management."
+            },
+            {
+              "name": "Identify (ID)",
+              "description": "The organization's current cybersecurity risks are understood. Categories: Asset Management, Risk Assessment, and Improvement."
+            },
+            {
+              "name": "Protect (PR)",
+              "description": "Safeguards to manage the organization's cybersecurity risks are used. Categories: Identity Management, Authentication, and Access Control, Awareness and Training, Data Security, Platform Security, and Technology Infrastructure Resilience."
+            },
+            {
+              "name": "Detect (DE)",
+              "description": "Possible cybersecurity attacks and compromises are found and analyzed. Categories: Continuous Monitoring and Adverse Event Analysis."
+            },
+            {
+              "name": "Respond (RS)",
+              "description": "Actions regarding a detected cybersecurity incident are taken. Categories: Incident Management, Incident Analysis, Incident Response Reporting and Communication, and Incident Mitigation."
+            },
+            {
+              "name": "Recover (RC)",
+              "description": "Assets and operations affected by a cybersecurity incident are restored. Categories: Incident Recovery Plan Execution and Incident Recovery Communication."
+            },
+            {
+              "name": "Implementation Examples",
+              "description": "NIST publishes concise, action-oriented examples for each Subcategory through the CSF 2.0 Reference Tool. NIST states they are not a complete list of actions and not a baseline of required actions."
+            },
+            {
+              "name": "Informative References",
+              "description": "Mappings from Core outcomes to other standards and controls, such as SP 800-53, held in the NIST OLIR catalog. NIST states they are not the only way to achieve an outcome."
+            }
+          ]
+        },
+        "dueDiligence": {
+          "request": [
+            "Ask which NIST publication and version the vendor means. CSF 2.0 (CSWP 29) is an outcomes framework, SP 800-53 is a catalog of security and privacy controls, and SP 800-171 is a set of requirements for protecting Controlled Unclassified Information in nonfederal systems.",
+            "Request the Current Profile, or a summary of it, with its documented scope. Check that the scope covers the systems, data, and services you are buying.",
+            "Request the Target Profile and the gap action plan (risk register or POA&M). Check that gaps relevant to your data have owners and dates.",
+            "If the vendor cites a Tier, ask whether it applies to governance, management, or both, and what evidence supports it.",
+            "Ask who performed the assessment, when, and by what method. Distinguish a self-assessment from an independent assessment, and ask for the assessor's report if one exists.",
+            "Ask how the vendor addresses the GV.SC Category, including how it assesses its own critical suppliers (ID.RA-10) and includes them in incident response (GV.SC-08)."
+          ],
+          "redFlags": [
+            "A \"NIST certified\" claim or a certificate presented as issued under the CSF. NIST does not offer certification for CSF implementations.",
+            "Use of the NIST name or the CSF Six Functions graphic in a way that implies NIST endorsement. NIST permits republishing the graphic only when it does not imply endorsement of a commercial product or service.",
+            "A bare \"NIST compliant\" claim with no publication number, version, or scope.",
+            "Documents built on CSF 1.1 identifiers such as ID.BE, PR.AC, or PR.IP presented as current. NIST moved or decomposed these Categories in CSF 2.0.",
+            "A mapping table offered as proof of equivalence to SP 800-53 or another standard. NIST states mappings are not always one-to-one and equivalency should not be assumed from relationship tables alone.",
+            "A Tier rating with no Profile, scope, or assessment date behind it."
+          ]
+        },
+        "faqs": [
+          {
+            "question": "Can a vendor be NIST CSF certified?",
+            "answer": "No. NIST states it does not offer certifications or endorsements of CSF-related products, implementations, or services and has no plans for a conformity assessment program. The most a vendor can show is its Profiles, gap analysis, and any independent assessment it commissioned."
+          },
+          {
+            "question": "How is the CSF different from SP 800-53 and SP 800-171?",
+            "answer": "NIST describes the CSF Functions, Categories, and Subcategories as an organizing principle for cybersecurity objectives, while control sets such as SP 800-53 and SP 800-171 provide the safeguards. SP 800-53 is a control catalog for information systems and organizations, and SP 800-171 gives federal agencies recommended requirements to impose on nonfederal organizations that handle Controlled Unclassified Information."
+          },
+          {
+            "question": "Is the CSF mandatory?",
+            "answer": "For most organizations, no. NIST states Executive Order 13800 made the framework mandatory for U.S. federal agencies, and a customer contract can also require it."
+          },
+          {
+            "question": "What changed from CSF 1.1 to 2.0?",
+            "answer": "CSF 2.0, published 2024-02-26, added the Govern Function and moved much of the old Identify content into it, including supply chain risk management (now GV.SC). Protect gained Platform Security (PR.PS) and Technology Infrastructure Resilience (PR.IR), and NIST states no 1.1 content was removed."
+          },
+          {
+            "question": "Are the Tiers a maturity score we can compare across vendors?",
+            "answer": "NIST describes the Tiers as a notional illustration of the rigor of governance and management practices, and their use is optional. A Tier only means something alongside the Profile, scope, and evidence it was based on."
+          },
+          {
+            "question": "Do we need a consultant or assessor to use the CSF?",
+            "answer": "No. NIST states external experts are not required to implement the CSF, and NIST does not recommend consultants or assessors."
+          }
+        ]
       }
     },
     {
