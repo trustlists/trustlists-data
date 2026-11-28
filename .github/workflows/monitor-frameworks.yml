@@ -1,0 +1,64 @@
+name: Monitor Framework Sources
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "23 9 * * 1"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Restore prior snapshots
+        uses: actions/cache/restore@v4
+        with:
+          path: monitor/snapshots
+          key: framework-monitor-${{ github.run_id }}
+          restore-keys: |
+            framework-monitor-
+
+      - name: Fetch and compare official sources
+        run: npm run monitor:frameworks
+
+      - name: Save current snapshots
+        uses: actions/cache/save@v4
+        with:
+          path: monitor/snapshots
+          key: framework-monitor-${{ github.run_id }}
+
+      - name: Upload change evidence
+        if: ${{ hashFiles('monitor/issue-payload.json') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: framework-monitor-change-evidence
+          path: monitor/issue-payload.json
+
+      - name: Open triage issue
+        if: ${{ hashFiles('monitor/issue-payload.json') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node -e "const fs=require('fs');const p=require('./monitor/issue-payload.json');fs.writeFileSync('/tmp/framework-monitor-body.md',p.body);fs.writeFileSync('/tmp/framework-monitor-title.txt',p.title)"
+          gh label create framework-monitor --color 1d76db --description "Official framework source monitoring" --force
+          gh label create triage --color fbca04 --description "Needs review and triage" --force
+          gh issue create \
+            --title "$(cat /tmp/framework-monitor-title.txt)" \
+            --body-file /tmp/framework-monitor-body.md \
+            --label framework-monitor \
+            --label triage

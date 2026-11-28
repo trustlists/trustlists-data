@@ -1,0 +1,2761 @@
+{
+  "schemaVersion": "1.0.0",
+  "asOf": "2026-11-27",
+  "frameworks": [
+    {
+      "id": "soc2-type2",
+      "slug": "soc-2-type-2",
+      "name": "SOC 2 Type II",
+      "aliases": [
+        "SOC 2 Type II",
+        "SOC 2 Type 2",
+        "SOC2 Type II"
+      ],
+      "family": "assurance",
+      "kind": "attestation",
+      "status": "active",
+      "owner": {
+        "name": "AICPA & CIMA",
+        "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+      },
+      "issuedBy": [
+        "Independent licensed CPA firm"
+      ],
+      "whoNeedsIt": [
+        "service-organizations"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A restricted-use SOC 2 examination report covering control operating effectiveness over a stated period.",
+      "howToGet": [
+        "Define the system and scope.",
+        "Prepare the control environment and evidence.",
+        "Engage an independent licensed CPA firm for the examination."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "A report covers the examination period stated in the report; AICPA does not define a universal expiration date."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Request the complete report through the vendor.",
+          "Confirm report period, system scope, trust services categories, auditor opinion, exceptions, and complementary user entity controls."
+        ]
+      },
+      "currentVersion": "AICPA Trust Services Criteria and SOC 2 reporting guidance",
+      "upcomingDeadlines": [],
+      "related": [
+        "soc2-type1",
+        "soc2",
+        "soc3"
+      ],
+      "terminology": {
+        "preferred": "has a SOC 2 Type II report",
+        "avoid": [
+          "SOC 2 certified",
+          "SOC 2 certification"
+        ]
+      },
+      "summary": "An independent CPA examination of controls relevant to selected trust services categories, including tests of operating effectiveness over a period.",
+      "sources": [
+        {
+          "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+          "claim": "AICPA defines SOC 2 as an examination for service organizations based on trust services criteria; a Type II report includes tests of controls and results over a period.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "soc2-type1",
+      "slug": "soc-2-type-1",
+      "name": "SOC 2 Type I",
+      "aliases": [
+        "SOC 2 Type I",
+        "SOC 2 Type 1",
+        "SOC2 Type I"
+      ],
+      "family": "assurance",
+      "kind": "attestation",
+      "status": "active",
+      "owner": {
+        "name": "AICPA & CIMA",
+        "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+      },
+      "issuedBy": [
+        "Independent licensed CPA firm"
+      ],
+      "whoNeedsIt": [
+        "service-organizations"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A restricted-use SOC 2 examination report on control design and implementation as of a specified date.",
+      "howToGet": [
+        "Define the system and scope.",
+        "Prepare the control environment and description.",
+        "Engage an independent licensed CPA firm for the examination."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The report addresses a specified date; AICPA does not define a universal expiration date."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Request the complete report.",
+          "Confirm the as-of date, scope, trust services categories, auditor opinion, and exceptions."
+        ]
+      },
+      "currentVersion": "AICPA Trust Services Criteria and SOC 2 reporting guidance",
+      "upcomingDeadlines": [],
+      "related": [
+        "soc2-type2",
+        "soc2",
+        "soc3"
+      ],
+      "terminology": {
+        "preferred": "has a SOC 2 Type I report",
+        "avoid": [
+          "SOC 2 certified",
+          "SOC 2 certification"
+        ]
+      },
+      "summary": "An independent CPA examination of the design and implementation of controls at a specified date.",
+      "sources": [
+        {
+          "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+          "claim": "AICPA defines SOC 2 reporting for service organizations; a Type I report addresses suitability of control design at a specified date.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "soc2",
+      "slug": "soc-2",
+      "name": "SOC 2",
+      "aliases": [
+        "SOC 2",
+        "SOC2"
+      ],
+      "family": "assurance",
+      "kind": "attestation",
+      "status": "active",
+      "owner": {
+        "name": "AICPA & CIMA",
+        "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+      },
+      "issuedBy": [
+        "Independent licensed CPA firm"
+      ],
+      "whoNeedsIt": [
+        "service-organizations"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A restricted-use SOC 2 examination report; the report itself identifies whether it is Type I or Type II.",
+      "howToGet": [
+        "Define the system and selected trust services categories.",
+        "Prepare controls and evidence.",
+        "Engage an independent licensed CPA firm."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The report states an as-of date or examination period and has no universal AICPA expiration date."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Request the report and identify its type.",
+          "Confirm scope, period, auditor opinion, exceptions, and complementary controls."
+        ]
+      },
+      "currentVersion": "AICPA Trust Services Criteria and SOC 2 reporting guidance",
+      "upcomingDeadlines": [],
+      "related": [
+        "soc2-type1",
+        "soc2-type2",
+        "soc3"
+      ],
+      "terminology": {
+        "preferred": "has a SOC 2 report",
+        "avoid": [
+          "SOC 2 certified",
+          "SOC 2 certification"
+        ]
+      },
+      "summary": "The general label for an AICPA SOC examination of controls relevant to security, availability, processing integrity, confidentiality, or privacy.",
+      "sources": [
+        {
+          "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+          "claim": "AICPA describes SOC 2 reports as examinations of controls relevant to the trust services criteria for service organizations.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "soc1",
+      "slug": "soc-1-type-2",
+      "name": "SOC 1 Type II",
+      "aliases": [
+        "SOC 1",
+        "SOC 1 Type II",
+        "SOC 1 Type 2"
+      ],
+      "family": "assurance",
+      "kind": "attestation",
+      "status": "active",
+      "owner": {
+        "name": "AICPA & CIMA",
+        "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+      },
+      "issuedBy": [
+        "Independent licensed CPA firm"
+      ],
+      "whoNeedsIt": [
+        "service-organizations"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A restricted-use SOC 1 report on controls relevant to user entities internal control over financial reporting.",
+      "howToGet": [
+        "Identify services and controls relevant to user financial reporting.",
+        "Prepare the system description and evidence.",
+        "Engage an independent licensed CPA firm."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "A Type II report covers its stated examination period and has no universal AICPA expiration date."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Request the complete report.",
+          "Confirm it is Type II and review scope, period, opinion, exceptions, and user controls."
+        ]
+      },
+      "currentVersion": "AICPA SSAE reporting guidance",
+      "upcomingDeadlines": [],
+      "related": [
+        "soc2-type2",
+        "sox"
+      ],
+      "terminology": {
+        "preferred": "has a SOC 1 Type II report",
+        "avoid": [
+          "SOC 1 certified"
+        ]
+      },
+      "summary": "A CPA examination of service-organization controls relevant to customers internal control over financial reporting.",
+      "sources": [
+        {
+          "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+          "claim": "AICPA defines SOC 1 reports for controls at a service organization relevant to user entities internal control over financial reporting.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "soc3",
+      "slug": "soc-3",
+      "name": "SOC 3",
+      "aliases": [
+        "SOC 3",
+        "SOC3"
+      ],
+      "family": "assurance",
+      "kind": "attestation",
+      "status": "active",
+      "owner": {
+        "name": "AICPA & CIMA",
+        "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+      },
+      "issuedBy": [
+        "Independent licensed CPA firm"
+      ],
+      "whoNeedsIt": [
+        "service-organizations"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A general-use SOC 3 report that may be distributed publicly.",
+      "howToGet": [
+        "Complete a SOC examination based on the trust services criteria.",
+        "Ask the CPA firm to issue the general-use SOC 3 report."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The report identifies its examination period; AICPA does not define a universal expiration date."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Obtain the public report from the organization.",
+          "Confirm the entity, system, period, and independent accountants opinion."
+        ]
+      },
+      "currentVersion": "AICPA Trust Services Criteria and SOC 3 reporting guidance",
+      "upcomingDeadlines": [],
+      "related": [
+        "soc2",
+        "soc2-type2"
+      ],
+      "terminology": {
+        "preferred": "has a SOC 3 report",
+        "avoid": [
+          "SOC 3 certified",
+          "SOC 3 certification"
+        ]
+      },
+      "summary": "A general-use report on controls relevant to trust services criteria, designed for public distribution.",
+      "sources": [
+        {
+          "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+          "claim": "AICPA identifies SOC 3 as a general-use report on controls at a service organization relevant to trust services criteria.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "iso27001",
+      "slug": "iso-27001",
+      "name": "ISO/IEC 27001:2022",
+      "aliases": [
+        "ISO 27001",
+        "ISO/IEC 27001",
+        "ISO 27001:2022"
+      ],
+      "family": "iso",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "ISO and IEC",
+        "url": "https://www.iso.org/standard/27001"
+      },
+      "issuedBy": [
+        "Independent certification body"
+      ],
+      "whoNeedsIt": [
+        "all-organizations"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A certificate identifying the certified information security management system scope, certification body, and validity dates.",
+      "howToGet": [
+        "Establish and operate an information security management system.",
+        "Perform internal audit and management review.",
+        "Complete certification audits with an independent certification body."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The certificate states its own validity and surveillance arrangements; ISO does not issue certificates."
+      },
+      "verification": {
+        "publicRegistry": "https://www.iafcertsearch.org/",
+        "whatToAskFor": [
+          "Request the certificate and statement of applicability.",
+          "Check scope, standard edition, certification body, accreditation, and dates."
+        ]
+      },
+      "currentVersion": "ISO/IEC 27001:2022 with Amendment 1:2024",
+      "upcomingDeadlines": [],
+      "related": [
+        "iso27701",
+        "iso27017",
+        "iso27018",
+        "soc2-type2"
+      ],
+      "terminology": {
+        "preferred": "is certified to ISO/IEC 27001",
+        "avoid": [
+          "ISO 27001 compliant without scope",
+          "ISO certified"
+        ]
+      },
+      "summary": "The international requirements standard for establishing, implementing, maintaining, and continually improving an information security management system.",
+      "sources": [
+        {
+          "url": "https://www.iso.org/standard/27001",
+          "claim": "ISO identifies ISO/IEC 27001:2022 as the requirements standard for information security management systems and explains that certification is performed by external certification bodies, not ISO.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.iso.org/standard/27001",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.iso.org/standard/27001"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "iso27701",
+      "slug": "iso-27701",
+      "name": "ISO/IEC 27701",
+      "aliases": [
+        "ISO 27701",
+        "ISO/IEC 27701"
+      ],
+      "family": "iso",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "ISO and IEC",
+        "url": "https://www.iso.org/standard/85819.html"
+      },
+      "issuedBy": [
+        "Independent certification body"
+      ],
+      "whoNeedsIt": [
+        "data-processors",
+        "all-organizations"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A certificate whose scope identifies the privacy information management system and applicable standard edition.",
+      "howToGet": [
+        "Operate a privacy information management system integrated with the relevant management-system requirements.",
+        "Complete internal review.",
+        "Complete certification audits with a certification body."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The certificate states its validity; ISO does not issue certificates or define one universal certificate term."
+      },
+      "verification": {
+        "publicRegistry": "https://www.iafcertsearch.org/",
+        "whatToAskFor": [
+          "Request the certificate.",
+          "Check edition, privacy roles, scope, certification body, accreditation, and dates."
+        ]
+      },
+      "currentVersion": "ISO/IEC 27701:2025",
+      "upcomingDeadlines": [],
+      "related": [
+        "iso27001",
+        "gdpr"
+      ],
+      "terminology": {
+        "preferred": "is certified to ISO/IEC 27701",
+        "avoid": [
+          "ISO 27701 compliant without scope"
+        ]
+      },
+      "summary": "An international privacy information management system standard for organizations acting as PII controllers or processors.",
+      "sources": [
+        {
+          "url": "https://www.iso.org/standard/85819.html",
+          "claim": "ISO lists ISO/IEC 27701:2025 as the privacy information management system requirements and guidance standard for PII controllers and processors.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.iso.org/standard/85819.html",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.iso.org/standard/85819.html"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "iso27017",
+      "slug": "iso-27017",
+      "name": "ISO/IEC 27017:2026",
+      "aliases": [
+        "ISO 27017",
+        "ISO/IEC 27017",
+        "ISO 27017:2026"
+      ],
+      "family": "iso",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "ISO and IEC",
+        "url": "https://www.iso.org/standard/27017"
+      },
+      "issuedBy": [
+        "Independent certification body where offered"
+      ],
+      "whoNeedsIt": [
+        "cloud-service-providers"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "An assessment or certificate whose scope identifies cloud security controls and the related management system.",
+      "howToGet": [
+        "Implement cloud-specific controls using ISO/IEC 27017 guidance.",
+        "Maintain the underlying information security management system.",
+        "Obtain independent assessment or certification where available."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "ISO/IEC 27017 is a code of practice; any certificate validity is set by the certification scheme and shown on the artifact."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Request the certificate or assessment statement.",
+          "Check scope, cloud services, underlying ISO/IEC 27001 certificate, body, and dates."
+        ]
+      },
+      "currentVersion": "ISO/IEC 27017:2026",
+      "upcomingDeadlines": [],
+      "related": [
+        "iso27001",
+        "iso27018"
+      ],
+      "terminology": {
+        "preferred": "has an ISO/IEC 27017 cloud-security assessment or certification",
+        "avoid": [
+          "ISO 27017 certified without scope"
+        ]
+      },
+      "summary": "Cloud-specific information security control guidance for cloud service providers and customers.",
+      "sources": [
+        {
+          "url": "https://www.iso.org/standard/27017",
+          "claim": "ISO identifies ISO/IEC 27017:2026 as the current guidance for information security controls applicable to cloud services.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.iso.org/standard/27017",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.iso.org/standard/27017"
+        }
+      ],
+      "published": true,
+      "needsReview": true,
+      "fieldNeedsReview": {
+        "/kind": "ISO publishes guidance rather than a standalone certifiable requirements standard; confirm how TrustLists should classify extension certificates offered by certification bodies."
+      }
+    },
+    {
+      "id": "iso27018",
+      "slug": "iso-27018",
+      "name": "ISO/IEC 27018:2025",
+      "aliases": [
+        "ISO 27018",
+        "ISO/IEC 27018",
+        "ISO 27018:2025"
+      ],
+      "family": "iso",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "ISO and IEC",
+        "url": "https://www.iso.org/standard/27018"
+      },
+      "issuedBy": [
+        "Independent certification body where offered"
+      ],
+      "whoNeedsIt": [
+        "cloud-service-providers",
+        "data-processors"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "An assessment or certificate scoped to protection of personally identifiable information in public-cloud processing.",
+      "howToGet": [
+        "Implement public-cloud PII protection controls.",
+        "Maintain the related information security management system.",
+        "Obtain independent assessment or certification where available."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "ISO/IEC 27018 is a code of practice; artifact validity depends on the certification scheme."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Request the certificate or assessment statement.",
+          "Check scope, cloud services, role as PII processor, body, edition, and dates."
+        ]
+      },
+      "currentVersion": "ISO/IEC 27018:2025",
+      "upcomingDeadlines": [],
+      "related": [
+        "iso27001",
+        "iso27017",
+        "iso27701"
+      ],
+      "terminology": {
+        "preferred": "has an ISO/IEC 27018 assessment or certification",
+        "avoid": [
+          "ISO 27018 compliant without scope"
+        ]
+      },
+      "summary": "A code of practice for protecting personally identifiable information processed in public clouds.",
+      "sources": [
+        {
+          "url": "https://www.iso.org/standard/27018",
+          "claim": "ISO identifies ISO/IEC 27018:2025 as the current guidance for protection of PII in public clouds acting as PII processors.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.iso.org/standard/27018",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.iso.org/standard/27018"
+        }
+      ],
+      "published": true,
+      "needsReview": true,
+      "fieldNeedsReview": {
+        "/kind": "ISO publishes guidance rather than a standalone certifiable requirements standard; confirm how TrustLists should classify extension certificates offered by certification bodies."
+      }
+    },
+    {
+      "id": "iso42001",
+      "slug": "iso-42001",
+      "name": "ISO/IEC 42001:2023",
+      "aliases": [
+        "ISO 42001",
+        "ISO/IEC 42001",
+        "ISO 42001:2023"
+      ],
+      "family": "iso",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "ISO and IEC",
+        "url": "https://www.iso.org/standard/81230.html"
+      },
+      "issuedBy": [
+        "Independent certification body"
+      ],
+      "whoNeedsIt": [
+        "ai-providers-deployers"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A certificate identifying the scope of the artificial intelligence management system.",
+      "howToGet": [
+        "Establish and operate an AI management system.",
+        "Complete internal audit and management review.",
+        "Complete certification audits with an independent certification body."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The certificate states its validity; ISO does not issue certificates."
+      },
+      "verification": {
+        "publicRegistry": "https://www.iafcertsearch.org/",
+        "whatToAskFor": [
+          "Request the certificate.",
+          "Check organizational and AI-system scope, certification body, accreditation, and dates."
+        ]
+      },
+      "currentVersion": "ISO/IEC 42001:2023",
+      "upcomingDeadlines": [],
+      "related": [
+        "eu-ai-act",
+        "iso27001"
+      ],
+      "terminology": {
+        "preferred": "is certified to ISO/IEC 42001",
+        "avoid": [
+          "AI Act certified",
+          "ISO AI compliant without scope"
+        ]
+      },
+      "summary": "The international requirements standard for an artificial intelligence management system.",
+      "sources": [
+        {
+          "url": "https://www.iso.org/standard/81230.html",
+          "claim": "ISO identifies ISO/IEC 42001:2023 as the management system standard specifying requirements for responsible development, provision, or use of AI systems.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.iso.org/standard/81230.html",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.iso.org/standard/81230.html"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "iso22301",
+      "slug": "iso-22301",
+      "name": "ISO 22301:2019",
+      "aliases": [
+        "ISO 22301",
+        "ISO 22301:2019"
+      ],
+      "family": "iso",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "ISO",
+        "url": "https://www.iso.org/standard/75106.html"
+      },
+      "issuedBy": [
+        "Independent certification body"
+      ],
+      "whoNeedsIt": [
+        "all-organizations"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A certificate identifying the scope of the business continuity management system.",
+      "howToGet": [
+        "Establish and operate a business continuity management system.",
+        "Exercise, audit, and review it.",
+        "Complete certification audits with a certification body."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The certificate states its validity; ISO does not issue certificates."
+      },
+      "verification": {
+        "publicRegistry": "https://www.iafcertsearch.org/",
+        "whatToAskFor": [
+          "Request the certificate.",
+          "Check scope, edition, certification body, accreditation, and dates."
+        ]
+      },
+      "currentVersion": "ISO 22301:2019",
+      "upcomingDeadlines": [],
+      "related": [
+        "iso27001"
+      ],
+      "terminology": {
+        "preferred": "is certified to ISO 22301",
+        "avoid": [
+          "business continuity certified without scope"
+        ]
+      },
+      "summary": "The international requirements standard for a business continuity management system.",
+      "sources": [
+        {
+          "url": "https://www.iso.org/standard/75106.html",
+          "claim": "ISO identifies ISO 22301:2019 as the requirements standard for implementing and maintaining an effective business continuity management system.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.iso.org/standard/75106.html",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.iso.org/standard/75106.html"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "iso9001",
+      "slug": "iso-9001",
+      "name": "ISO 9001:2026",
+      "aliases": [
+        "ISO 9001",
+        "ISO 9001:2015",
+        "ISO 9001:2026"
+      ],
+      "family": "iso",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "ISO",
+        "url": "https://www.iso.org/standard/9001"
+      },
+      "issuedBy": [
+        "Independent certification body"
+      ],
+      "whoNeedsIt": [
+        "quality-managed-organizations"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A certificate identifying the scope of the quality management system.",
+      "howToGet": [
+        "Establish and operate a quality management system.",
+        "Complete internal audit and management review.",
+        "Complete certification audits with a certification body."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The certificate states its validity; ISO does not issue certificates."
+      },
+      "verification": {
+        "publicRegistry": "https://www.iafcertsearch.org/",
+        "whatToAskFor": [
+          "Request the certificate.",
+          "Check scope, edition and amendments, certification body, accreditation, and dates."
+        ]
+      },
+      "currentVersion": "ISO 9001:2026",
+      "upcomingDeadlines": [
+        {
+          "date": "2029-09-30",
+          "summary": "Organizations certified to ISO 9001:2015 must complete transition to ISO 9001:2026 by this date under the published transition guidance.",
+          "source": "https://committee.iso.org/sites/tc176/home/news/content-left-area/news-and-updates/news.html"
+        }
+      ],
+      "related": [
+        "iso27001"
+      ],
+      "terminology": {
+        "preferred": "is certified to ISO 9001",
+        "avoid": [
+          "ISO certified"
+        ]
+      },
+      "summary": "The international requirements standard for quality management systems.",
+      "sources": [
+        {
+          "url": "https://www.iso.org/standard/9001",
+          "claim": "ISO identifies ISO 9001:2026, published 16 September 2026, as the current quality management system requirements standard and explains transition from the withdrawn 2015 edition.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        },
+        {
+          "url": "https://committee.iso.org/sites/tc176/home/news/content-left-area/news-and-updates/news.html",
+          "claim": "ISO Technical Committee 176 states that ISO 9001:2026 was published on 16 September 2026 and that organizations certified to ISO 9001:2015 have until 30 September 2029 to transition.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.iso.org/standard/9001",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.iso.org/standard/9001"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "hipaa",
+      "slug": "hipaa",
+      "name": "HIPAA",
+      "aliases": [
+        "HIPAA",
+        "HIPAA Security Rule",
+        "HIPAA Privacy Rule"
+      ],
+      "family": "health",
+      "kind": "law",
+      "status": "active",
+      "owner": {
+        "name": "U.S. Department of Health and Human Services",
+        "url": "https://www.hhs.gov/hipaa/index.html"
+      },
+      "issuedBy": [
+        "No certificate issuer; HHS enforces the HIPAA Rules"
+      ],
+      "whoNeedsIt": [
+        "healthcare"
+      ],
+      "jurisdiction": [
+        "united-states"
+      ],
+      "artifact": "Policies, risk analysis, safeguards, agreements, and other compliance evidence; HIPAA does not create an official certification.",
+      "howToGet": [
+        "Determine covered-entity or business-associate obligations.",
+        "Implement applicable Privacy, Security, and Breach Notification Rule requirements.",
+        "Maintain required documentation and agreements."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "HIPAA is an ongoing legal obligation, not a time-limited certification."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Ask for the role and scope of HIPAA obligations.",
+          "Request a business associate agreement where required.",
+          "Ask for current risk-analysis and safeguards evidence; do not rely on a badge as government certification."
+        ]
+      },
+      "currentVersion": "HIPAA Privacy, Security, and Breach Notification Rules",
+      "upcomingDeadlines": [],
+      "related": [
+        "hitrust"
+      ],
+      "terminology": {
+        "preferred": "states that it complies with applicable HIPAA requirements",
+        "avoid": [
+          "HIPAA certified",
+          "HHS-certified HIPAA compliant"
+        ]
+      },
+      "summary": "U.S. federal health-information rules governing covered entities and business associates.",
+      "sources": [
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/index.html",
+          "claim": "HHS describes the HIPAA Privacy, Security, and Breach Notification Rules, who must comply, and the required protections; HHS does not issue a general HIPAA compliance certificate.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/index.html",
+          "type": "regulation",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.hhs.gov/hipaa/for-professionals/index.html"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "hitrust",
+      "slug": "hitrust-csf",
+      "name": "HITRUST CSF",
+      "aliases": [
+        "HITRUST",
+        "HITRUST CSF",
+        "HITRUST r2",
+        "HITRUST i1",
+        "HITRUST e1"
+      ],
+      "family": "health",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "HITRUST Alliance",
+        "url": "https://hitrustalliance.net/hitrust-framework"
+      },
+      "issuedBy": [
+        "HITRUST after validated assessment with a HITRUST External Assessor where required"
+      ],
+      "whoNeedsIt": [
+        "healthcare",
+        "data-processors"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A HITRUST certification report and certification letter for the assessed scope and assessment type.",
+      "howToGet": [
+        "Choose an e1, i1, or r2 assessment based on assurance needs.",
+        "Define scope and prepare evidence in the HITRUST assessment platform.",
+        "Complete validation and HITRUST quality assurance."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "Validity varies by assessment type and is stated by HITRUST on the certification artifact."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Request the certification letter and report.",
+          "Check assessment type, scope, certification date, expiration, and any interim-assessment requirement."
+        ]
+      },
+      "currentVersion": "HITRUST CSF v11.9.0",
+      "upcomingDeadlines": [],
+      "related": [
+        "hipaa",
+        "iso27001"
+      ],
+      "terminology": {
+        "preferred": "holds a HITRUST certification for the stated scope",
+        "avoid": [
+          "HITRUST compliant"
+        ]
+      },
+      "summary": "A certifiable security and privacy control framework with assurance options of differing scope and rigor.",
+      "sources": [
+        {
+          "url": "https://hitrustalliance.net/advisories/haa-2026-005-csf-version-11.9.0-release",
+          "claim": "HITRUST announced CSF v11.9.0 on 24 September 2026 and documents the current e1, i1, and r2 assurance framework updates.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://hitrustalliance.net/advisories/haa-2026-005-csf-version-11.9.0-release",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://hitrustalliance.net/advisories/haa-2026-005-csf-version-11.9.0-release"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "gdpr",
+      "slug": "gdpr",
+      "name": "General Data Protection Regulation (GDPR)",
+      "aliases": [
+        "GDPR",
+        "EU GDPR",
+        "Regulation (EU) 2016/679"
+      ],
+      "family": "privacy",
+      "kind": "law",
+      "status": "active",
+      "owner": {
+        "name": "European Union",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      },
+      "issuedBy": [
+        "No general certificate issuer; supervisory authorities enforce the regulation"
+      ],
+      "whoNeedsIt": [
+        "data-processors",
+        "all-organizations"
+      ],
+      "jurisdiction": [
+        "european-union"
+      ],
+      "artifact": "Accountability evidence such as records of processing, notices, contracts, assessments, and security measures; no universal GDPR certificate.",
+      "howToGet": [
+        "Determine territorial scope and controller or processor role.",
+        "Establish a lawful, transparent processing program and data-subject rights procedures.",
+        "Maintain accountability and security evidence."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "GDPR duties are ongoing legal obligations."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Ask for role and processing scope.",
+          "Review the data processing agreement, transfer mechanism, subprocessors, security measures, and relevant impact assessments.",
+          "Treat certification claims as scheme-specific, not proof of total GDPR compliance."
+        ]
+      },
+      "currentVersion": "Regulation (EU) 2016/679",
+      "upcomingDeadlines": [],
+      "related": [
+        "ccpa",
+        "iso27701"
+      ],
+      "terminology": {
+        "preferred": "states that it complies with applicable GDPR obligations",
+        "avoid": [
+          "GDPR certified",
+          "GDPR certification without naming a scheme"
+        ]
+      },
+      "summary": "The European Union regulation governing processing of personal data and protecting individuals rights.",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "claim": "The official regulation establishes territorial scope, controller and processor duties, data-subject rights, accountability, security, and supervisory enforcement.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "type": "regulation",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "ccpa",
+      "slug": "ccpa-cpra",
+      "name": "California Consumer Privacy Act (CCPA), as amended by CPRA",
+      "aliases": [
+        "CCPA",
+        "CPRA",
+        "CCPA / CPRA",
+        "CCPA/CPRA"
+      ],
+      "family": "privacy",
+      "kind": "law",
+      "status": "active",
+      "owner": {
+        "name": "California Privacy Protection Agency",
+        "url": "https://cppa.ca.gov/regulations/"
+      },
+      "issuedBy": [
+        "No certificate issuer; California regulators enforce the law"
+      ],
+      "whoNeedsIt": [
+        "data-processors",
+        "all-organizations"
+      ],
+      "jurisdiction": [
+        "california",
+        "united-states"
+      ],
+      "artifact": "Compliance evidence such as notices, request procedures, contracts, opt-out controls, risk assessments where applicable, and data inventories.",
+      "howToGet": [
+        "Determine whether the business and processing are in scope.",
+        "Implement consumer notices, rights, opt-out, contracting, and security obligations.",
+        "Maintain required records and update practices as regulations change."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "CCPA obligations are ongoing legal obligations."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Ask which CCPA role applies.",
+          "Review privacy notices, service-provider or contractor terms, consumer-rights procedures, and sale or sharing controls."
+        ]
+      },
+      "currentVersion": "California Civil Code CCPA as amended, with CPPA regulations",
+      "upcomingDeadlines": [],
+      "related": [
+        "gdpr"
+      ],
+      "terminology": {
+        "preferred": "states that it complies with applicable CCPA and CPRA obligations",
+        "avoid": [
+          "CCPA certified",
+          "CPRA certified"
+        ]
+      },
+      "summary": "California consumer privacy law, amended by the California Privacy Rights Act and implemented through regulations.",
+      "sources": [
+        {
+          "url": "https://cppa.ca.gov/regulations/",
+          "claim": "The California Privacy Protection Agency publishes the operative CCPA regulations and rulemaking for consumer rights and business obligations under the CCPA as amended by CPRA.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://cppa.ca.gov/regulations/",
+          "type": "regulation",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://cppa.ca.gov/regulations/"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "pci",
+      "slug": "pci-dss",
+      "name": "PCI DSS",
+      "aliases": [
+        "PCI",
+        "PCI DSS",
+        "PCI-DSS",
+        "PCI DSS 4.0.1"
+      ],
+      "family": "payments",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "PCI Security Standards Council",
+        "url": "https://www.pcisecuritystandards.org/standards/pci-dss/"
+      },
+      "issuedBy": [
+        "Qualified Security Assessor or eligible self-assessing entity, with acceptance by the relevant acquirer or payment brand"
+      ],
+      "whoNeedsIt": [
+        "payment-ecosystem"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A Report on Compliance or Self-Assessment Questionnaire plus the applicable Attestation of Compliance.",
+      "howToGet": [
+        "Confirm merchant or service-provider scope and validation level.",
+        "Implement PCI DSS requirements and complete the applicable assessment.",
+        "Submit the required attestation and evidence to the accepting entity."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": 12,
+        "basis": "PCI SSC validation documents are completed annually, with other activities occurring at the frequencies specified by PCI DSS."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Request the current Attestation of Compliance.",
+          "Confirm entity name, assessed services, merchant or service-provider status, assessment method, version, date, and scope."
+        ]
+      },
+      "currentVersion": "PCI DSS v4.0.1",
+      "upcomingDeadlines": [],
+      "related": [
+        "soc2-type2"
+      ],
+      "terminology": {
+        "preferred": "has a current PCI DSS Attestation of Compliance for the stated scope",
+        "avoid": [
+          "PCI certified without validation details"
+        ]
+      },
+      "summary": "The payment-card industry data security standard and validation program for entities that store, process, transmit, or affect account data security.",
+      "sources": [
+        {
+          "url": "https://www.pcisecuritystandards.org/standards/pci-dss/",
+          "claim": "PCI SSC publishes PCI DSS v4.0.1 and the official validation documents, including reports, self-assessment questionnaires, and attestations of compliance.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.pcisecuritystandards.org/standards/pci-dss/",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.pcisecuritystandards.org/standards/pci-dss/"
+        }
+      ],
+      "published": true,
+      "needsReview": true,
+      "fieldNeedsReview": {
+        "/kind": "The allowed enum has no compliance-standard kind; confirm whether TrustLists should classify PCI DSS by its validation artifact as certification or attestation."
+      }
+    },
+    {
+      "id": "fedramp",
+      "slug": "fedramp",
+      "name": "FedRAMP",
+      "aliases": [
+        "FedRAMP",
+        "FedRAMP Authorized",
+        "FedRAMP Ready"
+      ],
+      "family": "public-sector",
+      "kind": "authorization",
+      "status": "active",
+      "owner": {
+        "name": "U.S. General Services Administration",
+        "url": "https://www.fedramp.gov/"
+      },
+      "issuedBy": [
+        "Federal agency or FedRAMP Board, using an accredited Third Party Assessment Organization"
+      ],
+      "whoNeedsIt": [
+        "cloud-service-providers",
+        "government-contractors"
+      ],
+      "jurisdiction": [
+        "united-states"
+      ],
+      "artifact": "A FedRAMP authorization package and Marketplace designation for a defined cloud service offering and impact level.",
+      "howToGet": [
+        "Select an agency or FedRAMP authorization path and define the cloud service boundary.",
+        "Prepare the security package and complete independent assessment.",
+        "Obtain authorization and perform continuous monitoring."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "Authorization is maintained through continuous monitoring and recurring assessment rather than a fixed certificate term."
+      },
+      "verification": {
+        "publicRegistry": "https://marketplace.fedramp.gov/products",
+        "whatToAskFor": [
+          "Check the official Marketplace product entry and exact service offering.",
+          "Confirm impact level, authorization status, authorizing entity, and package access."
+        ]
+      },
+      "currentVersion": "FedRAMP Revision 5 baselines",
+      "upcomingDeadlines": [],
+      "related": [
+        "stateramp",
+        "txramp",
+        "cmmc"
+      ],
+      "terminology": {
+        "preferred": "has a FedRAMP authorization for the named offering and impact level",
+        "avoid": [
+          "FedRAMP certified",
+          "FedRAMP compliant"
+        ]
+      },
+      "summary": "The U.S. government-wide program for standardized security assessment, authorization, and continuous monitoring of cloud services.",
+      "sources": [
+        {
+          "url": "https://www.fedramp.gov/authorization/",
+          "claim": "FedRAMP describes agency and FedRAMP authorization paths, independent 3PAO assessment, authorization packages, Marketplace status, and continuous monitoring.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.fedramp.gov/authorization/",
+          "type": "program",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.fedramp.gov/authorization/"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "txramp",
+      "slug": "tx-ramp",
+      "name": "TX-RAMP",
+      "aliases": [
+        "TX-RAMP",
+        "TXRAMP",
+        "Texas Risk and Authorization Management Program"
+      ],
+      "family": "public-sector",
+      "kind": "authorization",
+      "status": "active",
+      "owner": {
+        "name": "Texas Department of Information Resources",
+        "url": "https://dir.texas.gov/information-security/texas-risk-and-authorization-management-program-tx-ramp"
+      },
+      "issuedBy": [
+        "Texas Department of Information Resources"
+      ],
+      "whoNeedsIt": [
+        "cloud-service-providers",
+        "public-sector-suppliers"
+      ],
+      "jurisdiction": [
+        "texas",
+        "united-states"
+      ],
+      "artifact": "A TX-RAMP certification for a defined cloud service and certification level.",
+      "howToGet": [
+        "Determine the required TX-RAMP level for the Texas agency use case.",
+        "Submit the cloud service security documentation through an accepted path.",
+        "Maintain certification and report material changes as required."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The official certification record and TX-RAMP program rules determine term and renewal for each certification path."
+      },
+      "verification": {
+        "publicRegistry": "https://dir.texas.gov/tx-ramp-certified-cloud-products",
+        "whatToAskFor": [
+          "Check the official certified cloud products list.",
+          "Confirm vendor, exact product, level, certification path, and expiration."
+        ]
+      },
+      "currentVersion": "TX-RAMP program requirements in effect on the review date",
+      "upcomingDeadlines": [],
+      "related": [
+        "fedramp",
+        "stateramp"
+      ],
+      "terminology": {
+        "preferred": "has TX-RAMP certification for the named cloud product and level",
+        "avoid": [
+          "TX-RAMP certified without product or level"
+        ]
+      },
+      "summary": "Texas authorization and certification program for cloud computing services used by state agencies.",
+      "sources": [
+        {
+          "url": "https://dir.texas.gov/information-security/texas-risk-and-authorization-management-program-tx-ramp",
+          "claim": "Texas DIR defines TX-RAMP certification requirements for cloud computing services used by Texas state agencies and publishes a certified-products list.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://dir.texas.gov/information-security/texas-risk-and-authorization-management-program-tx-ramp",
+          "type": "program",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://dir.texas.gov/information-security/texas-risk-and-authorization-management-program-tx-ramp"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "stateramp",
+      "slug": "govramp",
+      "name": "GovRAMP",
+      "aliases": [
+        "StateRAMP",
+        "GovRAMP",
+        "State Risk and Authorization Management Program"
+      ],
+      "family": "public-sector",
+      "kind": "authorization",
+      "status": "renamed",
+      "renamedTo": "GovRAMP",
+      "owner": {
+        "name": "GovRAMP",
+        "url": "https://www.govramp.org/"
+      },
+      "issuedBy": [
+        "GovRAMP Program Management Office and participating governments, supported by approved assessment organizations"
+      ],
+      "whoNeedsIt": [
+        "cloud-service-providers",
+        "public-sector-suppliers"
+      ],
+      "jurisdiction": [
+        "united-states"
+      ],
+      "artifact": "A GovRAMP security status for a defined cloud service offering in the GovRAMP Authorized Product List.",
+      "howToGet": [
+        "Choose the applicable GovRAMP security status and define service scope.",
+        "Complete required documentation and independent assessment.",
+        "Obtain the status and maintain continuous monitoring."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "Statuses depend on continued program requirements and monitoring, not a generic certificate term."
+      },
+      "verification": {
+        "publicRegistry": "https://www.govramp.org/authorized-product-list/",
+        "whatToAskFor": [
+          "Check the official Authorized Product List.",
+          "Confirm exact product, provider, impact level, status, and dates."
+        ]
+      },
+      "currentVersion": "GovRAMP program requirements in effect on the review date",
+      "upcomingDeadlines": [],
+      "related": [
+        "fedramp",
+        "txramp"
+      ],
+      "terminology": {
+        "preferred": "has the stated GovRAMP status for the named offering",
+        "avoid": [
+          "StateRAMP certified",
+          "GovRAMP certified without status"
+        ]
+      },
+      "summary": "The program formerly named StateRAMP, providing standardized cloud security verification for state, local, tribal, and educational public-sector use.",
+      "sources": [
+        {
+          "url": "https://www.govramp.org/stateramp-is-now-govramp/",
+          "claim": "The program owner announced that StateRAMP became GovRAMP and explains that existing security statuses and the public authorized product list continue under the GovRAMP name.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.govramp.org/stateramp-is-now-govramp/",
+          "type": "program",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.govramp.org/stateramp-is-now-govramp/"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "cmmc",
+      "slug": "cmmc",
+      "name": "CMMC",
+      "aliases": [
+        "CMMC",
+        "CMMC 2.0",
+        "Cybersecurity Maturity Model Certification"
+      ],
+      "family": "public-sector",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "U.S. Department of Defense",
+        "url": "https://dodcio.defense.gov/CMMC/"
+      },
+      "issuedBy": [
+        "Authorized CMMC Third-Party Assessment Organization for Level 2 certification assessments; Department of Defense for Level 3"
+      ],
+      "whoNeedsIt": [
+        "government-contractors"
+      ],
+      "jurisdiction": [
+        "united-states"
+      ],
+      "artifact": "A CMMC status at the required level in the Department of Defense supplier systems, supported by assessment and affirmation records.",
+      "howToGet": [
+        "Determine the contract-required CMMC level and assessment type.",
+        "Implement the applicable safeguarding requirements.",
+        "Complete self, C3PAO, or government assessment and submit required affirmation."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "Validity depends on level and assessment type: Level 1 self-assessment status is annual, while specified Level 2 and Level 3 statuses run three years with annual affirmations."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Ask for the required and achieved CMMC level, assessment type, scope, date, and status identifier.",
+          "Confirm applicability to the specific contracting entity and environment."
+        ]
+      },
+      "currentVersion": "CMMC Program, 32 CFR part 170",
+      "upcomingDeadlines": [],
+      "related": [
+        "nist",
+        "fedramp"
+      ],
+      "terminology": {
+        "preferred": "holds CMMC status at Level X for the stated assessment scope",
+        "avoid": [
+          "CMMC compliant without level and assessment type"
+        ]
+      },
+      "summary": "The Department of Defense program for assessing defense contractors implementation of required safeguarding controls.",
+      "sources": [
+        {
+          "url": "https://dodcio.defense.gov/CMMC/About/",
+          "claim": "DoD describes CMMC levels, self and third-party assessment paths, C3PAO roles, annual Level 1 status, three-year specified Level 2 and Level 3 statuses, annual affirmations, and phased contract implementation.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://dodcio.defense.gov/CMMC/About/",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://dodcio.defense.gov/CMMC/About/"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "irap",
+      "slug": "irap",
+      "name": "IRAP",
+      "aliases": [
+        "IRAP",
+        "Infosec Registered Assessors Program"
+      ],
+      "family": "public-sector",
+      "kind": "framework",
+      "status": "active",
+      "owner": {
+        "name": "Australian Signals Directorate",
+        "url": "https://www.cyber.gov.au/business-government/assess-and-improve-your-cyber-security/irap"
+      },
+      "issuedBy": [
+        "ASD-endorsed IRAP assessor provides an assessment; the Australian government does not certify products through IRAP"
+      ],
+      "whoNeedsIt": [
+        "cloud-service-providers",
+        "public-sector-suppliers"
+      ],
+      "jurisdiction": [
+        "australia"
+      ],
+      "artifact": "An independent IRAP assessment report against the applicable Australian Government security requirements.",
+      "howToGet": [
+        "Define the system, information classification, and assessment scope.",
+        "Engage an ASD-endorsed IRAP assessor.",
+        "Address findings and provide the report to the authorizing entity for its risk decision."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "IRAP is an assessment process; the authorizing entity determines currency and reassessment needs."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Request the assessment report or appropriate summary.",
+          "Confirm assessor endorsement, scope, assessment date, classification, control baseline, findings, and authorizing decision."
+        ]
+      },
+      "currentVersion": "IRAP policy and Australian Government Information Security Manual in effect on the review date",
+      "upcomingDeadlines": [],
+      "related": [
+        "iso27001"
+      ],
+      "terminology": {
+        "preferred": "has completed an IRAP assessment for the stated scope",
+        "avoid": [
+          "IRAP certified",
+          "ASD certified"
+        ]
+      },
+      "summary": "An Australian government program of endorsed assessors who independently assess systems against government security requirements.",
+      "sources": [
+        {
+          "url": "https://www.cyber.gov.au/business-government/assess-and-improve-your-cyber-security/irap",
+          "claim": "The Australian Signals Directorate states that IRAP assessors independently assess security, and that ASD does not certify, endorse, or accredit cloud services through IRAP.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.cyber.gov.au/business-government/assess-and-improve-your-cyber-security/irap",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.cyber.gov.au/business-government/assess-and-improve-your-cyber-security/irap"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "c5",
+      "slug": "bsi-c5",
+      "name": "BSI C5",
+      "aliases": [
+        "C5",
+        "BSI C5",
+        "Cloud Computing Compliance Criteria Catalogue"
+      ],
+      "family": "cloud",
+      "kind": "attestation",
+      "status": "active",
+      "owner": {
+        "name": "German Federal Office for Information Security (BSI)",
+        "url": "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html"
+      },
+      "issuedBy": [
+        "Independent public accountant under the C5 attestation framework"
+      ],
+      "whoNeedsIt": [
+        "cloud-service-providers"
+      ],
+      "jurisdiction": [
+        "germany"
+      ],
+      "artifact": "An independent C5 attestation report, Type 1 or Type 2, for a defined cloud service scope.",
+      "howToGet": [
+        "Define the cloud service scope and implement the C5 criteria.",
+        "Prepare the system description and evidence.",
+        "Engage an independent auditor for a Type 1 or Type 2 attestation."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The report states its point-in-time date or examination period; C5 does not define a universal certificate expiration."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Request the complete attestation report.",
+          "Confirm report type, cloud-service scope, criteria version, period, auditor opinion, deviations, and additional criteria."
+        ]
+      },
+      "currentVersion": "C5:2026",
+      "upcomingDeadlines": [],
+      "related": [
+        "soc2-type2",
+        "iso27001"
+      ],
+      "terminology": {
+        "preferred": "has a C5 Type 1 or Type 2 attestation report",
+        "avoid": [
+          "C5 certified"
+        ]
+      },
+      "summary": "German BSI cloud-security criteria used for independent accountant attestations of cloud services.",
+      "sources": [
+        {
+          "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/CloudComputing/ComplianceControlsCatalogue/2026/C5_2026.html",
+          "claim": "BSI publishes C5:2026 as the current cloud computing criteria catalogue and describes independent attestation reporting for cloud service providers.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/CloudComputing/ComplianceControlsCatalogue/2026/C5_2026.html",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/CloudComputing/ComplianceControlsCatalogue/2026/C5_2026.html"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "csa-star",
+      "slug": "csa-star",
+      "name": "CSA STAR",
+      "aliases": [
+        "CSA STAR",
+        "STAR Level 1",
+        "STAR Level 2",
+        "Security Trust Assurance and Risk"
+      ],
+      "family": "cloud",
+      "kind": "registry",
+      "status": "active",
+      "owner": {
+        "name": "Cloud Security Alliance",
+        "url": "https://cloudsecurityalliance.org/star"
+      },
+      "issuedBy": [
+        "Cloud Security Alliance registry; independent certification or attestation bodies for Level 2 programs"
+      ],
+      "whoNeedsIt": [
+        "cloud-service-providers"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A public STAR Registry listing containing a Level 1 self-assessment or a recognized Level 2 certification or attestation.",
+      "howToGet": [
+        "Select the STAR assurance level and applicable program.",
+        "Complete and submit the required CAIQ or independent assessment artifact.",
+        "Maintain the public registry listing and update it as required."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "Validity and renewal depend on the STAR level and underlying certification or attestation shown in the registry entry."
+      },
+      "verification": {
+        "publicRegistry": "https://cloudsecurityalliance.org/star/registry",
+        "whatToAskFor": [
+          "Find the exact provider in the official STAR Registry.",
+          "Confirm level, scope, submitted artifact, dates, and underlying certification or attestation."
+        ]
+      },
+      "currentVersion": "STAR program using the current Cloud Controls Matrix and CAIQ",
+      "upcomingDeadlines": [],
+      "related": [
+        "iso27001",
+        "soc2-type2"
+      ],
+      "terminology": {
+        "preferred": "is listed in the CSA STAR Registry at the stated level",
+        "avoid": [
+          "CSA STAR certified without naming the level"
+        ]
+      },
+      "summary": "A public cloud assurance registry with self-assessment and independent assurance levels based on CSA cloud controls.",
+      "sources": [
+        {
+          "url": "https://cloudsecurityalliance.org/star",
+          "claim": "Cloud Security Alliance describes STAR levels, the Level 1 self-assessment path, Level 2 independent assurance paths, and verification through the public STAR Registry.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://cloudsecurityalliance.org/star",
+          "type": "registry",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://cloudsecurityalliance.org/star"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "ce-plus",
+      "slug": "cyber-essentials-plus",
+      "name": "Cyber Essentials Plus",
+      "aliases": [
+        "Cyber Essentials Plus",
+        "CE+",
+        "Cyber Essentials +"
+      ],
+      "family": "united-kingdom",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "UK National Cyber Security Centre",
+        "url": "https://www.ncsc.gov.uk/cyberessentials/overview"
+      },
+      "issuedBy": [
+        "IASME-licensed certification body"
+      ],
+      "whoNeedsIt": [
+        "all-organizations",
+        "government-contractors"
+      ],
+      "jurisdiction": [
+        "united-kingdom"
+      ],
+      "artifact": "A Cyber Essentials Plus certificate for a defined organization and assessment scope.",
+      "howToGet": [
+        "Complete Cyber Essentials requirements and scope the assessment.",
+        "Undergo hands-on technical verification by a certification body.",
+        "Remediate failures and obtain the certificate."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": 12,
+        "basis": "NCSC states that Cyber Essentials certification must be renewed annually."
+      },
+      "verification": {
+        "publicRegistry": "https://registry.blockmarktech.com/certificates",
+        "whatToAskFor": [
+          "Check the certificate registry.",
+          "Confirm legal entity, scope, certification level, issue date, and expiration."
+        ]
+      },
+      "currentVersion": "Cyber Essentials requirements in effect on the assessment date",
+      "upcomingDeadlines": [],
+      "related": [
+        "ce"
+      ],
+      "terminology": {
+        "preferred": "holds a current Cyber Essentials Plus certificate",
+        "avoid": [
+          "NCSC audited without naming the certification body"
+        ]
+      },
+      "summary": "The independently tested version of the UK Cyber Essentials baseline cyber-security scheme.",
+      "sources": [
+        {
+          "url": "https://www.ncsc.gov.uk/cyberessentials/overview",
+          "claim": "NCSC distinguishes Cyber Essentials Plus by independent technical testing and states that Cyber Essentials certifications renew annually.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.ncsc.gov.uk/cyberessentials/overview",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.ncsc.gov.uk/cyberessentials/overview"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "ce",
+      "slug": "cyber-essentials",
+      "name": "Cyber Essentials",
+      "aliases": [
+        "Cyber Essentials",
+        "CE"
+      ],
+      "family": "united-kingdom",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "UK National Cyber Security Centre",
+        "url": "https://www.ncsc.gov.uk/cyberessentials/overview"
+      },
+      "issuedBy": [
+        "IASME-licensed certification body"
+      ],
+      "whoNeedsIt": [
+        "all-organizations",
+        "government-contractors"
+      ],
+      "jurisdiction": [
+        "united-kingdom"
+      ],
+      "artifact": "A Cyber Essentials certificate for a defined organization and assessment scope.",
+      "howToGet": [
+        "Define the assessment scope.",
+        "Complete the verified self-assessment questionnaire.",
+        "Remediate failures and obtain certification through a certification body."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": 12,
+        "basis": "NCSC states that Cyber Essentials certification must be renewed annually."
+      },
+      "verification": {
+        "publicRegistry": "https://registry.blockmarktech.com/certificates",
+        "whatToAskFor": [
+          "Check the certificate registry.",
+          "Confirm legal entity, scope, issue date, and expiration."
+        ]
+      },
+      "currentVersion": "Cyber Essentials requirements in effect on the assessment date",
+      "upcomingDeadlines": [],
+      "related": [
+        "ce-plus"
+      ],
+      "terminology": {
+        "preferred": "holds a current Cyber Essentials certificate",
+        "avoid": [
+          "NCSC certified"
+        ]
+      },
+      "summary": "A UK government-backed baseline cyber-security certification based on a verified self-assessment.",
+      "sources": [
+        {
+          "url": "https://www.ncsc.gov.uk/cyberessentials/overview",
+          "claim": "NCSC describes Cyber Essentials as a verified self-assessment certification and states that certification renews annually.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.ncsc.gov.uk/cyberessentials/overview",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.ncsc.gov.uk/cyberessentials/overview"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "nist",
+      "slug": "nist-csf",
+      "name": "NIST Cybersecurity Framework (CSF)",
+      "aliases": [
+        "NIST",
+        "NIST CSF",
+        "NIST Cybersecurity Framework",
+        "CSF 2.0"
+      ],
+      "family": "security-frameworks",
+      "kind": "framework",
+      "status": "active",
+      "owner": {
+        "name": "National Institute of Standards and Technology",
+        "url": "https://www.nist.gov/cyberframework"
+      },
+      "issuedBy": [
+        "No issuer; organizations use the voluntary framework"
+      ],
+      "whoNeedsIt": [
+        "all-organizations"
+      ],
+      "jurisdiction": [
+        "global",
+        "united-states"
+      ],
+      "artifact": "An organization-defined current and target profile, gap analysis, implementation evidence, or independent assessment; NIST issues no CSF certificate.",
+      "howToGet": [
+        "Establish organizational context and a current profile.",
+        "Define a target profile and prioritize gaps.",
+        "Implement, measure, and improve outcomes across Govern, Identify, Protect, Detect, Respond, and Recover."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "CSF alignment is an ongoing risk-management practice, not a time-limited certification."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Ask which NIST publication and version is meant.",
+          "For CSF, request scope, current and target profiles, implementation tiers if used, gaps, and assessment method.",
+          "Do not treat a bare NIST label as proof of CSF, SP 800-53, or SP 800-171 alignment."
+        ]
+      },
+      "currentVersion": "NIST CSF 2.0",
+      "upcomingDeadlines": [],
+      "related": [
+        "cmmc",
+        "iso27001"
+      ],
+      "terminology": {
+        "preferred": "aligns its security program to NIST CSF 2.0 for the stated scope",
+        "avoid": [
+          "NIST certified",
+          "NIST compliant",
+          "NIST without publication number"
+        ]
+      },
+      "summary": "NISTs voluntary cybersecurity risk-management framework, organized around six functions in version 2.0.",
+      "sources": [
+        {
+          "url": "https://www.nist.gov/cyberframework",
+          "claim": "NIST publishes CSF 2.0 as voluntary guidance for managing cybersecurity risk and identifies its six functions; NIST does not certify organizations to the CSF.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.nist.gov/cyberframework",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.nist.gov/cyberframework"
+        }
+      ],
+      "published": true,
+      "needsReview": true,
+      "fieldNeedsReview": {
+        "/aliases": "A bare NIST label can refer to CSF, SP 800-53, SP 800-171, or another publication and must remain flagged during company-label normalization."
+      }
+    },
+    {
+      "id": "dora",
+      "slug": "dora",
+      "name": "Digital Operational Resilience Act (DORA)",
+      "aliases": [
+        "DORA",
+        "Digital Operational Resilience Act",
+        "Regulation (EU) 2022/2554"
+      ],
+      "family": "european-union",
+      "kind": "law",
+      "status": "active",
+      "owner": {
+        "name": "European Union",
+        "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+      },
+      "issuedBy": [
+        "No certificate issuer; competent financial supervisors enforce the regulation"
+      ],
+      "whoNeedsIt": [
+        "financial-entities",
+        "data-processors"
+      ],
+      "jurisdiction": [
+        "european-union"
+      ],
+      "artifact": "Governance, ICT risk, incident, testing, resilience, and third-party risk documentation; no universal DORA certificate.",
+      "howToGet": [
+        "Determine financial-entity or ICT third-party scope.",
+        "Implement ICT risk management, incident reporting, testing, and third-party controls.",
+        "Maintain registers and evidence required by the regulation and technical standards."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "DORA is an ongoing legal obligation and has applied since 17 January 2025."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Ask for the entity role and in-scope services.",
+          "Review ICT risk framework, incident process, resilience testing, subcontracting and contract terms, and register-of-information support."
+        ]
+      },
+      "currentVersion": "Regulation (EU) 2022/2554 and applicable technical standards",
+      "upcomingDeadlines": [],
+      "related": [
+        "nis2",
+        "gdpr"
+      ],
+      "terminology": {
+        "preferred": "states that it supports applicable DORA obligations",
+        "avoid": [
+          "DORA certified"
+        ]
+      },
+      "summary": "EU financial-sector law establishing digital operational resilience and ICT third-party risk requirements.",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+          "claim": "The official regulation defines covered financial entities and ICT third-party requirements and states that it applies from 17 January 2025.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+          "type": "regulation",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "nis2",
+      "slug": "nis2",
+      "name": "NIS 2 Directive",
+      "aliases": [
+        "NIS 2",
+        "NIS2",
+        "Directive (EU) 2022/2555"
+      ],
+      "family": "european-union",
+      "kind": "law",
+      "status": "active",
+      "owner": {
+        "name": "European Union",
+        "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+      },
+      "issuedBy": [
+        "No certificate issuer; EU Member State competent authorities enforce national implementing law"
+      ],
+      "whoNeedsIt": [
+        "critical-infrastructure",
+        "all-organizations"
+      ],
+      "jurisdiction": [
+        "european-union"
+      ],
+      "artifact": "Risk-management, incident-reporting, governance, and supply-chain evidence under applicable national law; no universal NIS 2 certificate.",
+      "howToGet": [
+        "Determine whether the entity is essential or important under national implementation.",
+        "Implement required cybersecurity risk-management and governance measures.",
+        "Establish incident notification and evidence procedures."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "NIS 2 obligations are ongoing under Member State implementing laws."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Ask which national implementing law and entity classification apply.",
+          "Review scope, governance, risk measures, supply-chain controls, and incident reporting procedures."
+        ]
+      },
+      "currentVersion": "Directive (EU) 2022/2555 and national implementing laws",
+      "upcomingDeadlines": [],
+      "related": [
+        "dora",
+        "gdpr"
+      ],
+      "terminology": {
+        "preferred": "states that it complies with applicable NIS 2 implementing law",
+        "avoid": [
+          "NIS 2 certified"
+        ]
+      },
+      "summary": "EU directive expanding cybersecurity risk-management and incident-reporting duties for essential and important entities.",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
+          "claim": "The official directive defines essential and important entities, risk-management and reporting duties, and the 17 October 2024 Member State transposition deadline.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
+          "type": "regulation",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "eu-ai-act",
+      "slug": "eu-ai-act",
+      "name": "EU Artificial Intelligence Act",
+      "aliases": [
+        "EU AI Act",
+        "AI Act",
+        "Regulation (EU) 2024/1689"
+      ],
+      "family": "european-union",
+      "kind": "law",
+      "status": "active",
+      "owner": {
+        "name": "European Union",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      },
+      "issuedBy": [
+        "No general certificate issuer; market-surveillance and notifying authorities oversee applicable obligations"
+      ],
+      "whoNeedsIt": [
+        "ai-providers-deployers",
+        "data-processors"
+      ],
+      "jurisdiction": [
+        "european-union"
+      ],
+      "artifact": "Risk-management, technical documentation, instructions, logs, conformity evidence, registration, and governance records as applicable to the AI-system role and risk class.",
+      "howToGet": [
+        "Classify the AI-system role and risk category.",
+        "Implement applicable prohibited-practice, transparency, general-purpose AI, or high-risk obligations.",
+        "Complete conformity assessment and registration where required and maintain post-market controls."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The Act creates ongoing legal duties with phased application dates."
+      },
+      "verification": {
+        "publicRegistry": null,
+        "whatToAskFor": [
+          "Ask for provider or deployer role and risk classification.",
+          "For high-risk systems, request conformity evidence, EU declaration where applicable, registration, instructions, monitoring, and incident processes."
+        ]
+      },
+      "currentVersion": "Regulation (EU) 2024/1689 as amended by Regulation (EU) 2026/1744",
+      "upcomingDeadlines": [
+        {
+          "date": "2027-12-02",
+          "summary": "High-risk AI-system obligations for systems classified under Article 6(2) and Annex III apply no later than this date.",
+          "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+        },
+        {
+          "date": "2028-08-02",
+          "summary": "High-risk AI-system obligations for product-related systems classified under Article 6(1) and Annex I apply no later than this date.",
+          "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+        }
+      ],
+      "related": [
+        "iso42001",
+        "gdpr"
+      ],
+      "terminology": {
+        "preferred": "states that it meets applicable EU AI Act obligations for the stated role and system",
+        "avoid": [
+          "EU AI Act certified without a named conformity route"
+        ]
+      },
+      "summary": "EU regulation establishing risk-based obligations for AI systems and general-purpose AI models.",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+          "claim": "The 2026 Digital Omnibus amendment updates the AI Act and sets no-later-than application dates of 2 December 2027 for Annex III high-risk systems and 2 August 2028 for Annex I product-related high-risk systems.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+          "type": "regulation",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "sox",
+      "slug": "sarbanes-oxley",
+      "name": "Sarbanes-Oxley Act (SOX)",
+      "aliases": [
+        "SOX",
+        "Sarbanes-Oxley",
+        "Sarbanes Oxley",
+        "Sarbanes-Oxley Act"
+      ],
+      "family": "financial-reporting",
+      "kind": "law",
+      "status": "active",
+      "owner": {
+        "name": "U.S. Securities and Exchange Commission",
+        "url": "https://www.sec.gov/spotlight/sarbanes-oxley.htm"
+      },
+      "issuedBy": [
+        "No certificate issuer; company officers certify filings and independent auditors attest where required"
+      ],
+      "whoNeedsIt": [
+        "public-companies",
+        "service-organizations"
+      ],
+      "jurisdiction": [
+        "united-states"
+      ],
+      "artifact": "Management certifications and assessments of internal control over financial reporting, plus independent auditor attestation where required.",
+      "howToGet": [
+        "Determine issuer and section applicability.",
+        "Document, operate, and evaluate internal control over financial reporting.",
+        "Complete required officer certifications, disclosures, and auditor attestation."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "SOX creates recurring legal and reporting obligations tied to SEC filings."
+      },
+      "verification": {
+        "publicRegistry": "https://www.sec.gov/edgar/search/",
+        "whatToAskFor": [
+          "Review the issuers SEC filings and internal-control disclosures.",
+          "For a service provider, request relevant SOC 1 evidence rather than a SOX certificate."
+        ]
+      },
+      "currentVersion": "Sarbanes-Oxley Act of 2002 and SEC implementing rules",
+      "upcomingDeadlines": [],
+      "related": [
+        "soc1"
+      ],
+      "terminology": {
+        "preferred": "supports customers SOX controls or is subject to applicable SOX requirements",
+        "avoid": [
+          "SOX certified",
+          "SOX certification"
+        ]
+      },
+      "summary": "U.S. public-company law covering financial reporting, officer certifications, auditor independence, and internal control requirements.",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/spotlight/sarbanes-oxley.htm",
+          "claim": "The SEC describes Sarbanes-Oxley requirements and implementing rules for public-company reporting, officer certification, and internal control over financial reporting.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.sec.gov/spotlight/sarbanes-oxley.htm",
+          "type": "regulation",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.sec.gov/spotlight/sarbanes-oxley.htm"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    },
+    {
+      "id": "iso20000",
+      "slug": "iso-20000-1",
+      "name": "ISO/IEC 20000-1:2018",
+      "aliases": [
+        "ISO 20000",
+        "ISO/IEC 20000",
+        "ISO 20000-1",
+        "ISO/IEC 20000-1"
+      ],
+      "family": "iso",
+      "kind": "certification",
+      "status": "active",
+      "owner": {
+        "name": "ISO and IEC",
+        "url": "https://www.iso.org/standard/70636.html"
+      },
+      "issuedBy": [
+        "Independent certification body"
+      ],
+      "whoNeedsIt": [
+        "service-organizations"
+      ],
+      "jurisdiction": [
+        "global"
+      ],
+      "artifact": "A certificate identifying the scope of the service management system.",
+      "howToGet": [
+        "Establish and operate a service management system.",
+        "Complete internal audit and management review.",
+        "Complete certification audits with an independent certification body."
+      ],
+      "typicalTimeline": null,
+      "validity": {
+        "termMonths": null,
+        "basis": "The certificate states its validity; ISO does not issue certificates."
+      },
+      "verification": {
+        "publicRegistry": "https://www.iafcertsearch.org/",
+        "whatToAskFor": [
+          "Request the certificate.",
+          "Check service scope, edition and amendments, certification body, accreditation, and dates."
+        ]
+      },
+      "currentVersion": "ISO/IEC 20000-1:2018 with Amendment 1:2024",
+      "upcomingDeadlines": [],
+      "related": [
+        "iso27001",
+        "iso9001"
+      ],
+      "terminology": {
+        "preferred": "is certified to ISO/IEC 20000-1",
+        "avoid": [
+          "ISO 20000 compliant without scope"
+        ]
+      },
+      "summary": "The international requirements standard for establishing, implementing, maintaining, and improving a service management system.",
+      "sources": [
+        {
+          "url": "https://www.iso.org/standard/70636.html",
+          "claim": "ISO identifies ISO/IEC 20000-1:2018 as the service management system requirements standard and lists Amendment 1:2024.",
+          "retrievedAt": "2026-11-27",
+          "primary": true
+        }
+      ],
+      "monitor": [
+        {
+          "url": "https://www.iso.org/standard/70636.html",
+          "type": "standard",
+          "frequency": "weekly"
+        }
+      ],
+      "lastReviewedAt": "2026-11-27",
+      "reviewedBy": "trustlists research (agent-drafted)",
+      "changelog": [
+        {
+          "date": "2026-11-27",
+          "summary": "Initial agent-drafted primary-source reference published.",
+          "source": "https://www.iso.org/standard/70636.html"
+        }
+      ],
+      "published": true,
+      "needsReview": false,
+      "fieldNeedsReview": {}
+    }
+  ]
+}

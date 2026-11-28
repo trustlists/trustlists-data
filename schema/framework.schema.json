@@ -1,0 +1,382 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/trustlists/trustlists-data/schema/framework.schema.json",
+  "title": "TrustLists compliance framework dataset",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "asOf", "frameworks"],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "asOf": {
+      "type": "string",
+      "format": "date"
+    },
+    "frameworks": {
+      "type": "array",
+      "minItems": 32,
+      "maxItems": 32,
+      "items": {
+        "$ref": "#/$defs/framework"
+      }
+    }
+  },
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stringList": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nonEmptyString"
+      },
+      "uniqueItems": true
+    },
+    "framework": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "slug",
+        "name",
+        "aliases",
+        "family",
+        "kind",
+        "status",
+        "owner",
+        "issuedBy",
+        "whoNeedsIt",
+        "jurisdiction",
+        "artifact",
+        "howToGet",
+        "typicalTimeline",
+        "validity",
+        "verification",
+        "currentVersion",
+        "upcomingDeadlines",
+        "related",
+        "terminology",
+        "summary",
+        "sources",
+        "monitor",
+        "lastReviewedAt",
+        "reviewedBy",
+        "changelog",
+        "published",
+        "needsReview",
+        "fieldNeedsReview"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "aliases": {
+          "$ref": "#/$defs/stringList"
+        },
+        "family": {
+          "enum": [
+            "assurance",
+            "iso",
+            "health",
+            "privacy",
+            "payments",
+            "cloud",
+            "public-sector",
+            "united-kingdom",
+            "european-union",
+            "security-frameworks",
+            "financial-reporting"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "attestation",
+            "certification",
+            "authorization",
+            "law",
+            "framework",
+            "registry"
+          ]
+        },
+        "status": {
+          "enum": ["active", "renamed", "retired"]
+        },
+        "renamedTo": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "owner": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "url"],
+          "properties": {
+            "name": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            }
+          }
+        },
+        "issuedBy": {
+          "$ref": "#/$defs/stringList"
+        },
+        "whoNeedsIt": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "service-organizations",
+              "cloud-service-providers",
+              "data-processors",
+              "healthcare",
+              "payment-ecosystem",
+              "government-contractors",
+              "public-sector-suppliers",
+              "financial-entities",
+              "critical-infrastructure",
+              "ai-providers-deployers",
+              "all-organizations",
+              "public-companies",
+              "quality-managed-organizations"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "jurisdiction": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "global",
+              "united-states",
+              "california",
+              "texas",
+              "european-union",
+              "united-kingdom",
+              "australia",
+              "germany"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "artifact": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "howToGet": {
+          "$ref": "#/$defs/stringList"
+        },
+        "typicalTimeline": {
+          "type": ["string", "null"]
+        },
+        "validity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["termMonths", "basis"],
+          "properties": {
+            "termMonths": {
+              "type": ["integer", "null"],
+              "minimum": 1
+            },
+            "basis": {
+              "$ref": "#/$defs/nonEmptyString"
+            }
+          }
+        },
+        "verification": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["publicRegistry", "whatToAskFor"],
+          "properties": {
+            "publicRegistry": {
+              "type": ["string", "null"],
+              "format": "uri"
+            },
+            "whatToAskFor": {
+              "$ref": "#/$defs/stringList"
+            }
+          }
+        },
+        "currentVersion": {
+          "type": ["string", "null"]
+        },
+        "upcomingDeadlines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["date", "summary", "source"],
+            "properties": {
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "summary": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "source": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          }
+        },
+        "related": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "uniqueItems": true
+        },
+        "terminology": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["preferred", "avoid"],
+          "properties": {
+            "preferred": {
+              "$ref": "#/$defs/nonEmptyString"
+            },
+            "avoid": {
+              "$ref": "#/$defs/stringList"
+            }
+          }
+        },
+        "summary": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["url", "claim", "retrievedAt", "primary"],
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              "claim": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "retrievedAt": {
+                "type": "string",
+                "format": "date"
+              },
+              "primary": {
+                "const": true
+              }
+            }
+          }
+        },
+        "monitor": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["url", "type", "frequency"],
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              "type": {
+                "enum": ["standard", "regulation", "program", "registry", "news"]
+              },
+              "frequency": {
+                "enum": ["weekly", "monthly", "quarterly"]
+              }
+            }
+          }
+        },
+        "lastReviewedAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "reviewedBy": {
+          "const": "trustlists research (agent-drafted)"
+        },
+        "changelog": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["date", "summary", "source"],
+            "properties": {
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "summary": {
+                "$ref": "#/$defs/nonEmptyString"
+              },
+              "source": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          }
+        },
+        "published": {
+          "type": "boolean"
+        },
+        "needsReview": {
+          "type": "boolean"
+        },
+        "fieldNeedsReview": {
+          "type": "object",
+          "description": "JSON-pointer-like field names whose values need human or further primary-source review.",
+          "propertyNames": {
+            "pattern": "^/[A-Za-z0-9~_/-]+$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "renamed"
+              }
+            }
+          },
+          "then": {
+            "required": ["renamedTo"]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "needsReview": {
+                "const": false
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "fieldNeedsReview": {
+                "type": "object",
+                "maxProperties": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

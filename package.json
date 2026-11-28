@@ -5,6 +5,14 @@
   "description": "Open trust-center dataset snapshots from TrustLists",
   "type": "module",
   "scripts": {
-    "sync": "node scripts/sync-data.mjs"
+    "sync": "node scripts/sync-data.mjs",
+    "validate": "npm run validate:frameworks",
+    "validate:frameworks": "node scripts/validate-frameworks.mjs",
+    "monitor:frameworks": "node scripts/monitor-frameworks.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
   }
 }
