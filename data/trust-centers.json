@@ -557,6 +557,19 @@
       ]
     },
     {
+      "name": "Acclaim AI",
+      "website": "https://www.acclaim.ai",
+      "trustCenter": "https://trust.acclaim.ai/",
+      "platform": "SafeBase",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=acclaim.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
+    },
+    {
       "name": "Accountsiq",
       "website": "https://accountsiq.com",
       "trustCenter": "https://trust.accountsiq.com",
@@ -1351,6 +1364,22 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Akitra",
+      "website": "https://akitra.com",
+      "trustCenter": "https://trust.akitra.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=akitra.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 42001",
+        "GDPR",
+        "VAPT"
+      ]
+    },
+    {
       "name": "Akute Health",
       "website": "https://www.akutehealth.com",
       "trustCenter": "https://trust.akutehealth.com",
@@ -1552,6 +1581,19 @@
         "TX-RAMP"
       ],
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Allermuir Capital",
+      "website": "https://allermuircapital.com",
+      "trustCenter": "https://app.vanta.com/allermuircapital.com/trust/mb5jn6uib4ypcb5h9e670",
+      "platform": "Vanta",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=allermuircapital.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
     },
     {
       "name": "Alliedbenefit",
@@ -1833,6 +1875,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Amanah Tech",
+      "website": "https://amanah.com",
+      "trustCenter": "https://trustcenter.amanah.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=amanah.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Amazee",
       "website": "https://amazee.io",
       "trustCenter": "https://trust.amazee.io",
@@ -1869,6 +1923,18 @@
       "iconUrl": "https://www.google.com/s2/favicons?domain=getambassador.com&sz=128",
       "useBrandfetch": true,
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Amberflo",
+      "website": "https://amberflo.io",
+      "trustCenter": "https://trust.amberflo.io/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=amberflo.io&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2"
+      ]
     },
     {
       "name": "Ambi Robotics",
@@ -2206,6 +2272,19 @@
       "platform": "Vanta",
       "iconUrl": "https://www.google.com/s2/favicons?domain=antithesis.com&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Anvilogic",
+      "website": "https://anvilogic.com",
+      "trustCenter": "https://trust.anvilogic.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=anvilogic.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
     },
     {
       "name": "AnyDesk",
@@ -2611,6 +2690,20 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Aqua Voice",
+      "website": "https://aquavoice.com",
+      "trustCenter": "https://app.vanta.com/aquavoice.com/trust/6f0ehpcbakfh2e73cnoo3r",
+      "platform": "Vanta",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=aquavoice.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "HIPAA",
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
+    },
+    {
       "name": "Aquifer",
       "website": "https://aquifer.org",
       "trustCenter": "https://trust.aquifer.org",
@@ -2854,6 +2947,18 @@
       "platform": "Vanta",
       "iconUrl": "https://www.google.com/s2/favicons?domain=arize.com&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Arka Energy",
+      "website": "https://www.arkaenergy.com",
+      "trustCenter": "https://trustcenter.akitra.net/ArkaEnergy/index.html",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=arkaenergy.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
     },
     {
       "name": "Arkpes",
@@ -3649,6 +3754,19 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Autonomize AI",
+      "website": "https://autonomize.ai",
+      "trustCenter": "https://trust.autonomize.ai/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=autonomize.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "HIPAA"
+      ]
+    },
+    {
       "name": "Autoraptor",
       "website": "https://autoraptor.com",
       "trustCenter": "https://trust.autoraptor.com",
@@ -3955,6 +4073,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Axari",
+      "website": "https://www.axari.ai",
+      "trustCenter": "https://trust.axari.ai/",
+      "platform": "SafeBase",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=axari.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type I"
+      ]
+    },
+    {
       "name": "Axiad IDS",
       "website": "https://axiadids.com/",
       "trustCenter": "https://trustcenter.axiad.com/",
@@ -4255,6 +4385,18 @@
         "NIST"
       ],
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "BarBooks",
+      "website": "https://barbooks.co.uk",
+      "trustCenter": "https://trust.barbooks.co/",
+      "platform": "Vanta",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=barbooks.co.uk&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "ISO 27001"
+      ]
     },
     {
       "name": "Barry Callebaut",
@@ -5727,6 +5869,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Brexy",
+      "website": "https://brexy.ai",
+      "trustCenter": "https://brexy.trust.site/",
+      "platform": "Sprinto",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=brexy.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type I"
+      ]
+    },
+    {
       "name": "Bridgeathletic",
       "website": "https://bridgeathletic.com",
       "trustCenter": "https://trust.bridgeathletic.com",
@@ -7183,6 +7337,20 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Cequence Security",
+      "website": "https://cequence.ai",
+      "trustCenter": "https://trust.cequence.ai/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=cequence.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "PCI DSS"
+      ]
+    },
+    {
       "name": "CerberusAI",
       "website": "https://cerberussecurity.ai",
       "trustCenter": "https://trust.cerberussecurity.ai",
@@ -7964,6 +8132,18 @@
         "TX-RAMP"
       ],
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Civix",
+      "website": "https://gocivix.com",
+      "trustCenter": "https://trust.gocivix.com/",
+      "platform": "Vanta",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=gocivix.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
     },
     {
       "name": "Ckeditor",
@@ -9224,6 +9404,19 @@
       "iconUrl": "https://www.google.com/s2/favicons?domain=complycube.com&sz=128",
       "useBrandfetch": true,
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "ComplyJet",
+      "website": "https://www.complyjet.com",
+      "trustCenter": "https://trust.complyjet.com/",
+      "platform": "ComplyJet",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=complyjet.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
     },
     {
       "name": "Compulinkadvantage",
@@ -10815,6 +11008,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "DagKnows",
+      "website": "https://dagknows.com",
+      "trustCenter": "https://trustcenter.dagknows.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=dagknows.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Daily",
       "website": "https://daily.co",
       "trustCenter": "https://trust.daily.co",
@@ -11147,6 +11352,19 @@
       "lastVerified": "2026-05-06"
     },
     {
+      "name": "DataPelago",
+      "website": "https://datapelago.io",
+      "trustCenter": "https://trust.datapelago.io/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=datapelago.io&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
+    },
+    {
       "name": "DataRobot",
       "website": "https://datarobot.com",
       "trustCenter": "https://trust.datarobot.com",
@@ -11297,6 +11515,18 @@
         "ISO 27018"
       ],
       "lastVerified": "2026-09-01"
+    },
+    {
+      "name": "dbTez",
+      "website": "https://dbtez.com",
+      "trustCenter": "https://trust.dbtez.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=dbtez.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
     },
     {
       "name": "Ddiworld",
@@ -11665,6 +11895,18 @@
       "iconUrl": "https://www.google.com/s2/favicons?domain=dentalintel.com&sz=128"
     },
     {
+      "name": "DentScribe",
+      "website": "https://dentscribe.ai",
+      "trustCenter": "https://trust.dentscribe.ai/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=dentscribe.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "HIPAA"
+      ]
+    },
+    {
       "name": "Deputy",
       "website": "https://deputy.com",
       "trustCenter": "https://trust.deputy.com",
@@ -11994,6 +12236,20 @@
       "platform": "HyperComply",
       "iconUrl": "https://www.google.com/s2/favicons?domain=digital-science.com&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Digital Turbine",
+      "website": "https://digitalturbine.com",
+      "trustCenter": "https://trust.digitalturbine.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=digitalturbine.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 42001"
+      ]
     },
     {
       "name": "DigitalGenius",
@@ -13613,6 +13869,19 @@
       ]
     },
     {
+      "name": "Elucidata",
+      "website": "https://elucidata.io",
+      "trustCenter": "https://trustcenter.elucidata.io/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=elucidata.io&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "HIPAA"
+      ]
+    },
+    {
       "name": "Emanate",
       "website": "https://emanate.ai",
       "trustCenter": "https://trust.emanate.ai",
@@ -13624,6 +13893,21 @@
         "SOC 2 Type II",
         "HIPAA",
         "GDPR"
+      ]
+    },
+    {
+      "name": "Emapta",
+      "website": "https://emapta.com",
+      "trustCenter": "https://trustcenter.emapta.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=emapta.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type I",
+        "ISO 27001",
+        "ISO 27701",
+        "PCI DSS"
       ]
     },
     {
@@ -15237,6 +15521,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Fibbler",
+      "website": "https://www.fibbler.co",
+      "trustCenter": "https://fibbler.eu.trust.site/",
+      "platform": "Sprinto",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fibbler.co&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type I"
+      ]
+    },
+    {
       "name": "Fideo",
       "website": "https://fideo.ai",
       "trustCenter": "https://trust.fideo.ai",
@@ -15646,6 +15942,19 @@
       "lastVerified": "2026-09-01"
     },
     {
+      "name": "FirstShift",
+      "website": "https://firstshift.ai",
+      "trustCenter": "https://trustcenter.firstshift.ai/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=firstshift.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "GDPR"
+      ]
+    },
+    {
       "name": "Firststreet",
       "website": "https://firststreet.org",
       "trustCenter": "https://security.firststreet.org",
@@ -16036,6 +16345,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Fluidfit",
+      "website": "https://fluidfit.ai",
+      "trustCenter": "https://security.fluidfit.ai/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fluidfit.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Fluke",
       "website": "https://fluke.com",
       "trustCenter": "https://trust.fluke.com/",
@@ -16047,6 +16368,18 @@
       ],
       "useBrandfetch": true,
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Flume",
+      "website": "https://flumewater.com",
+      "trustCenter": "https://trustcenter.akitra.net/Flume/index.html",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=flumewater.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
     },
     {
       "name": "FlutterFlow",
@@ -16259,6 +16592,19 @@
       "iconUrl": "https://www.google.com/s2/favicons?domain=formslogic.com&sz=128",
       "useBrandfetch": true,
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Fortanix",
+      "website": "https://www.fortanix.com",
+      "trustCenter": "https://trustcenter.akitra.net/Fortanix/index.html",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fortanix.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
     },
     {
       "name": "Fortherecord",
@@ -16585,6 +16931,32 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Fynancial",
+      "website": "https://fynancial.com",
+      "trustCenter": "https://trust.fynancial.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fynancial.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "GDPR"
+      ]
+    },
+    {
+      "name": "Fystack",
+      "website": "https://fystack.io",
+      "trustCenter": "https://trust.fystack.io",
+      "platform": "Probo",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fystack.io&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "ISO 27001"
+      ]
+    },
+    {
       "name": "Fyxer",
       "website": "https://fyxer.ai",
       "trustCenter": "https://trust.fyxer.ai",
@@ -16701,6 +17073,15 @@
         "NIST"
       ],
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Gambit Communications",
+      "website": "https://gambitcomm.com",
+      "trustCenter": "https://trust.gambitcomm.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=gambitcomm.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28"
     },
     {
       "name": "Gamma",
@@ -17197,6 +17578,18 @@
       "lastVerified": "2026-09-01"
     },
     {
+      "name": "Gigaforce",
+      "website": "https://gigaforce.io",
+      "trustCenter": "https://trustcenter.akitra.net/Gigaforce/index.html",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=gigaforce.io&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Gigamon",
       "website": "https://www.gigamon.com/",
       "trustCenter": "https://trust.gigamon.com/",
@@ -17444,6 +17837,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Glooko",
+      "website": "https://www.glooko.com",
+      "trustCenter": "https://trustcenter.akitra.net/Glooko/index.html",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=glooko.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Gmelius",
       "website": "https://gmelius.com",
       "trustCenter": "https://trust.gmelius.com",
@@ -17501,6 +17906,19 @@
         "GDPR"
       ],
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "GoComet",
+      "website": "https://gocomet.com",
+      "trustCenter": "https://trust.gocomet.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=gocomet.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "GDPR"
+      ]
     },
     {
       "name": "GodHands",
@@ -17880,6 +18298,19 @@
       "platform": "Vanta",
       "iconUrl": "https://www.google.com/s2/favicons?domain=granola.ai&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Graphiant",
+      "website": "https://graphiant.com",
+      "trustCenter": "https://trust.graphiant.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=graphiant.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
     },
     {
       "name": "Graphify",
@@ -19032,6 +19463,18 @@
       "platform": "Vanta",
       "iconUrl": "https://www.google.com/s2/favicons?domain=helply.com&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Hermetic AI",
+      "website": "https://www.hermetic.ai",
+      "trustCenter": "https://trust.hermetic.ai/",
+      "platform": "Vanta",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=hermetic.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type I"
+      ]
     },
     {
       "name": "Herocoders",
@@ -20378,6 +20821,18 @@
       ]
     },
     {
+      "name": "ImpactCraft",
+      "website": "https://www.impactcraft.ai",
+      "trustCenter": "https://trust.impactcraft.ai/",
+      "platform": "ComplyJet",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=impactcraft.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type I"
+      ]
+    },
+    {
       "name": "Impartner",
       "website": "https://impartner.com",
       "trustCenter": "https://trustcenter.impartner.com",
@@ -20692,6 +21147,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "InnerActiv",
+      "website": "https://www.inneractiv.com",
+      "trustCenter": "https://inneractiv.trust.site/",
+      "platform": "Sprinto",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=inneractiv.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Innerai",
       "website": "https://innerai.com",
       "trustCenter": "https://trust.innerai.com",
@@ -20754,6 +21221,18 @@
       "iconUrl": "https://www.google.com/s2/favicons?domain=inscribe.ai&sz=128",
       "useBrandfetch": true,
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Insight Recon",
+      "website": "https://insightrecon.com",
+      "trustCenter": "https://trust.breachpoint.com/",
+      "platform": "ComplyJet",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=insightrecon.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2"
+      ]
     },
     {
       "name": "Insightsoftware",
@@ -23565,6 +24044,19 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "LayerZero",
+      "website": "https://layerzero.network",
+      "trustCenter": "https://trust.layerzero.network/",
+      "platform": "Vanta",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=layerzero.network&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type I",
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Laylo",
       "website": "https://laylo.com",
       "trustCenter": "https://trustcenter.laylo.com",
@@ -25304,6 +25796,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "MantisGrid AI",
+      "website": "https://mantisgrid.ai",
+      "trustCenter": "https://trust.mantisgrid.ai/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=mantisgrid.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "MANTL",
       "website": "https://mantl.com",
       "trustCenter": "https://security.mantl.com",
@@ -25389,6 +25893,18 @@
         "HIPAA"
       ],
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Marble",
+      "website": "https://marbleapi.com",
+      "trustCenter": "https://trust.marbleapi.com/",
+      "platform": "Vanta",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=marbleapi.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
     },
     {
       "name": "Marigold",
@@ -26417,6 +26933,19 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Mightycause",
+      "website": "https://www.mightycause.com",
+      "trustCenter": "https://trustcenter.akitra.net/Mightycause/index.html",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=mightycause.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2",
+        "SOC 1"
+      ]
+    },
+    {
       "name": "Mightynetworks",
       "website": "https://mightynetworks.com",
       "trustCenter": "https://trust.mightynetworks.com",
@@ -26640,6 +27169,18 @@
       "lastVerified": "2026-09-01"
     },
     {
+      "name": "MirrorMire",
+      "website": "https://mirrormire.ai",
+      "trustCenter": "https://mirrormire.trust.site/",
+      "platform": "Sprinto",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=mirrormire.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Mirrorweb",
       "website": "https://mirrorweb.com",
       "trustCenter": "https://trust.mirrorweb.com/",
@@ -26647,6 +27188,18 @@
       "iconUrl": "https://www.google.com/s2/favicons?domain=mirrorweb.com&sz=128",
       "useBrandfetch": true,
       "lastVerified": "2026-05-06"
+    },
+    {
+      "name": "Mission Inbox",
+      "website": "https://www.missioninbox.com",
+      "trustCenter": "https://trust.inc/mission-inbox-inc",
+      "platform": "Comp AI",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=missioninbox.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
     },
     {
       "name": "Missioncloud",
@@ -27658,6 +28211,19 @@
       "iconUrl": "https://www.google.com/s2/favicons?domain=nedigital.com&sz=128",
       "useBrandfetch": true,
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Neeve",
+      "website": "https://neeve.ai",
+      "trustCenter": "https://trust.neeve.ai/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=neeve.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
     },
     {
       "name": "Nektar",
@@ -30078,6 +30644,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Outerlimit",
+      "website": "https://www.outerlimit.com",
+      "trustCenter": "https://trust.outerlimit.com/",
+      "platform": "SafeBase",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=outerlimit.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type I"
+      ]
+    },
+    {
       "name": "Outfox Health",
       "website": "https://www.outfoxhealth.com",
       "trustCenter": "https://trust.outfoxhealth.com",
@@ -30324,6 +30902,18 @@
       ]
     },
     {
+      "name": "PageLoop AI",
+      "website": "https://www.pageloop.ai",
+      "trustCenter": "https://trust.pageloop.ai/",
+      "platform": "ComplyJet",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=pageloop.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type I"
+      ]
+    },
+    {
       "name": "PagerDuty",
       "website": "https://www.pagerduty.com/",
       "trustCenter": "https://www.pagerduty.com/security/",
@@ -30529,6 +31119,19 @@
       ],
       "useBrandfetch": true,
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Parashift",
+      "website": "https://parashift.io",
+      "trustCenter": "https://trust.parashift.io/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=parashift.io&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
     },
     {
       "name": "Parentsquare",
@@ -32100,6 +32703,19 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Portal26",
+      "website": "https://portal26.ai",
+      "trustCenter": "https://trust.portal26.ai/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=portal26.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "FedRAMP"
+      ]
+    },
+    {
       "name": "Portalhq",
       "website": "https://portalhq.io",
       "trustCenter": "https://trust.portalhq.io",
@@ -32314,6 +32930,34 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Precize",
+      "website": "https://precize.io",
+      "trustCenter": "https://trustcenter.precize.io/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=precize.io&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "HIPAA"
+      ]
+    },
+    {
+      "name": "Precognition Labs",
+      "website": "https://www.precognitionlabs.ai",
+      "trustCenter": "https://trust.precognitionlabs.ai/",
+      "platform": "ComplyJet",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=precognitionlabs.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2",
+        "ISO 27001",
+        "HIPAA",
+        "GDPR"
+      ]
+    },
+    {
       "name": "Predictiveindex",
       "website": "https://predictiveindex.com",
       "trustCenter": "https://trust.predictiveindex.com",
@@ -32504,6 +33148,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "PrivateAuto",
+      "website": "https://privateauto.com",
+      "trustCenter": "https://trust.privateauto.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=privateauto.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Privy",
       "website": "https://privy.io",
       "trustCenter": "https://trust.privy.io/",
@@ -32573,6 +33229,21 @@
       "platform": "HyperComply",
       "iconUrl": "https://www.google.com/s2/favicons?domain=procurify.com&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Prodigal",
+      "website": "https://www.prodigaltech.com",
+      "trustCenter": "https://trust.prodigaltech.com/",
+      "platform": "Sprinto",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=prodigaltech.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "PCI DSS",
+        "VAPT",
+        "IRS 1075"
+      ]
     },
     {
       "name": "Prodigyems",
@@ -34474,6 +35145,23 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "RelationalAI",
+      "website": "https://relational.ai",
+      "trustCenter": "https://trust.relational.ai/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=relational.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 42001",
+        "HIPAA",
+        "GDPR",
+        "VAPT"
+      ]
+    },
+    {
       "name": "Relayfi",
       "website": "https://relayfi.com",
       "trustCenter": "https://trust.relayfi.com",
@@ -34503,6 +35191,19 @@
         "PCI DSS"
       ],
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Relcu",
+      "website": "https://relcu.com",
+      "trustCenter": "https://security.relcu.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=relcu.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
     },
     {
       "name": "Released",
@@ -35445,6 +36146,18 @@
       ]
     },
     {
+      "name": "Rockfish Data",
+      "website": "https://www.rockfish.ai",
+      "trustCenter": "https://trust.rockfish.ai/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=rockfish.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Rogo",
       "website": "https://www.rogo.ai/",
       "trustCenter": "https://trust.rogo.ai/",
@@ -35505,6 +36218,18 @@
       "iconUrl": "https://www.google.com/s2/favicons?domain=rollstack.com&sz=128",
       "useBrandfetch": true,
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Romina Day",
+      "website": "https://www.rominaday.com",
+      "trustCenter": "https://trust.rominaday.com/",
+      "platform": "ComplyJet",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=rominaday.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
     },
     {
       "name": "Roompact",
@@ -36062,6 +36787,15 @@
       "platform": "Vanta",
       "iconUrl": "https://www.google.com/s2/favicons?domain=salesmessage.com&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "SalesMonk",
+      "website": "https://salesmonk.ai",
+      "trustCenter": "https://trust.salesmonk.ai/",
+      "platform": "ComplyJet",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=salesmonk.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28"
     },
     {
       "name": "SalesRabbit",
@@ -36704,6 +37438,19 @@
       "lastVerified": "2026-11-15"
     },
     {
+      "name": "Secro",
+      "website": "https://secro.io",
+      "trustCenter": "https://trust.secro.io/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=secro.io&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
+    },
+    {
       "name": "Secto",
       "website": "https://secto.io",
       "trustCenter": "https://trust.secto.io",
@@ -37069,6 +37816,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "SentiSum",
+      "website": "https://sentisum.com",
+      "trustCenter": "https://trust.sentisum.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=sentisum.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Sentra",
       "website": "https://www.sentra.io/",
       "trustCenter": "https://trust.sentra.io/",
@@ -37348,6 +38107,30 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Shazamme",
+      "website": "https://shazamme.com",
+      "trustCenter": "https://trust.shazamme.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=shazamme.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "ISO 27001"
+      ]
+    },
+    {
+      "name": "Sheetgo",
+      "website": "https://sheetgo.com",
+      "trustCenter": "https://trust.sheetgo.com/",
+      "platform": "ComplyJet",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=sheetgo.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2"
+      ]
+    },
+    {
       "name": "Shelf",
       "website": "https://shelf.io",
       "trustCenter": "https://trust.shelf.io",
@@ -37448,6 +38231,19 @@
       "lastVerified": "2026-06-01",
       "certifications": [
         "GDPR"
+      ]
+    },
+    {
+      "name": "Shippo",
+      "website": "https://goshippo.com",
+      "trustCenter": "https://trust.goshippo.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=goshippo.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "PCI DSS"
       ]
     },
     {
@@ -39402,6 +40198,15 @@
       "lastVerified": "2026-08-01"
     },
     {
+      "name": "Stake",
+      "website": "https://getstake.com",
+      "trustCenter": "https://stake.eu.trust.site/",
+      "platform": "Sprinto",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=getstake.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28"
+    },
+    {
       "name": "Staq",
       "website": "https://staq.io",
       "trustCenter": "https://trust.staq.io",
@@ -39965,6 +40770,18 @@
         "SOC 3"
       ],
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Stuut",
+      "website": "https://stuut.ai",
+      "trustCenter": "https://trust.stuut.co/",
+      "platform": "Vanta",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=stuut.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "HIPAA"
+      ]
     },
     {
       "name": "Subble",
@@ -40838,6 +41655,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Tactus AI",
+      "website": "https://tactus.ai",
+      "trustCenter": "https://tactus-ai.trust.site/",
+      "platform": "Sprinto",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=tactus.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Tago",
       "website": "https://tago.io",
       "trustCenter": "https://security.tago.io",
@@ -41356,6 +42185,23 @@
       "platform": "Vanta",
       "iconUrl": "https://www.google.com/s2/favicons?domain=tecton.ai&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Tekion",
+      "website": "https://tekion.com",
+      "trustCenter": "https://trust.tekion.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=tekion.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 27701",
+        "ISO 42001",
+        "GDPR",
+        "SOC 1"
+      ]
     },
     {
       "name": "Tekmetric",
@@ -41897,6 +42743,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "THINK Surgical",
+      "website": "https://thinksurgical.com",
+      "trustCenter": "https://trustcenter.akitra.net/THINKSurgical/index.html",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=thinksurgical.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type I"
+      ]
+    },
+    {
       "name": "Third Chair",
       "website": "https://usethirdchair.com",
       "trustCenter": "https://trust.usethirdchair.com",
@@ -42018,6 +42876,18 @@
       "platform": "Vanta",
       "iconUrl": "https://www.google.com/s2/favicons?domain=thrivelearning.com&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "ThriveStack",
+      "website": "https://thrivestack.ai",
+      "trustCenter": "https://trustcenter.thrivestack.ai/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=thrivestack.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
     },
     {
       "name": "Tibber",
@@ -42370,6 +43240,20 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Topia",
+      "website": "https://topia.com",
+      "trustCenter": "https://trustcenter.topia.com/",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=topia.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001",
+        "ISO 27701"
+      ]
+    },
+    {
       "name": "TopK",
       "website": "https://www.topk.io",
       "trustCenter": "https://trust.topk.io",
@@ -42479,6 +43363,21 @@
       "iconUrl": "https://www.google.com/s2/favicons?domain=traceroot.ai&sz=128",
       "useBrandfetch": true,
       "lastVerified": "2026-11-01"
+    },
+    {
+      "name": "Trackier",
+      "website": "https://trackier.com",
+      "trustCenter": "https://trustcenter.akitra.net/Trackier/index.html",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=trackier.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "ISO 27001",
+        "HIPAA",
+        "GDPR",
+        "CCPA"
+      ]
     },
     {
       "name": "Trackvia",
@@ -43169,6 +44068,18 @@
       "platform": "Vanta",
       "iconUrl": "https://www.google.com/s2/favicons?domain=turso.tech&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Tuskira AI",
+      "website": "https://www.tuskira.ai",
+      "trustCenter": "https://trustcenter.akitra.net/TuskiraAI/index.html",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=tuskira.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type I"
+      ]
     },
     {
       "name": "Tuva Health",
@@ -44218,6 +45129,31 @@
       "iconUrl": "https://www.google.com/s2/favicons?domain=getveles.com&sz=128",
       "useBrandfetch": true,
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Velmeni",
+      "website": "https://www.velmeni.ai",
+      "trustCenter": "https://trustcenter.akitra.net/Velmeni/index.html",
+      "platform": "Akitra",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=velmeni.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "HIPAA"
+      ]
+    },
+    {
+      "name": "Velo",
+      "website": "https://usevelo.ai",
+      "trustCenter": "https://trust.usevelo.ai/",
+      "platform": "Scrut",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=usevelo.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-28",
+      "certifications": [
+        "SOC 2 Type II",
+        "ISO 27001"
+      ]
     },
     {
       "name": "Velos",
@@ -47220,8 +48156,8 @@
     }
   ],
   "meta": {
-    "total": 4275,
-    "generated": "2026-11-28T02:19:48.957Z",
+    "total": 4349,
+    "generated": "2026-11-28T03:17:06.796Z",
     "version": "1.0.0"
   }
 }

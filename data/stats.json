@@ -1,13 +1,13 @@
 {
-  "totalCompanies": 4275,
+  "totalCompanies": 4349,
   "platformCounts": [
     {
       "platform": "Vanta",
-      "count": 2221
+      "count": 2229
     },
     {
       "platform": "SafeBase",
-      "count": 1285
+      "count": 1288
     },
     {
       "platform": "Oneleet",
@@ -22,12 +22,20 @@
       "count": 113
     },
     {
+      "platform": "Akitra",
+      "count": 45
+    },
+    {
       "platform": "Self-hosted",
       "count": 40
     },
     {
       "platform": "HyperComply",
       "count": 35
+    },
+    {
+      "platform": "Sprinto",
+      "count": 33
     },
     {
       "platform": "Bastion",
@@ -42,16 +50,12 @@
       "count": 28
     },
     {
-      "platform": "Sprinto",
-      "count": 26
-    },
-    {
       "platform": "Comp AI",
-      "count": 19
+      "count": 20
     },
     {
       "platform": "Scrut",
-      "count": 13
+      "count": 14
     },
     {
       "platform": "Delve",
@@ -63,7 +67,11 @@
     },
     {
       "platform": "Probo",
-      "count": 7
+      "count": 8
+    },
+    {
+      "platform": "ComplyJet",
+      "count": 8
     },
     {
       "platform": "TrustArc",
@@ -110,5 +118,5 @@
       "count": 1
     }
   ],
-  "generated": "2026-11-27T18:53:53.330Z"
+  "generated": "2026-11-28T03:17:06.929Z"
 }
