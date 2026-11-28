@@ -1263,7 +1263,7 @@
           "GDPR certification without naming a scheme"
         ]
       },
-      "summary": "The European Union regulation governing processing of personal data and protecting individuals rights.",
+      "summary": "The European Union regulation governing processing of personal data and protecting individuals' rights.",
       "sources": [
         {
           "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
@@ -2637,7 +2637,7 @@
         "soc1"
       ],
       "terminology": {
-        "preferred": "supports customers SOX controls or is subject to applicable SOX requirements",
+        "preferred": "supports customers' SOX controls or is subject to applicable SOX requirements",
         "avoid": [
           "SOX certified",
           "SOX certification"
