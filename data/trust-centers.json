@@ -11185,6 +11185,18 @@
       ]
     },
     {
+      "name": "Dawn Labs",
+      "website": "https://dawnlabs.tech",
+      "trustCenter": "https://trust.dawnlabs.tech/",
+      "platform": "Vanta",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=dawnlabs.tech&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-27",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "DaySmart",
       "website": "https://daysmart.com",
       "trustCenter": "https://trust.daysmart.com",
@@ -16729,6 +16741,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Geekflare",
+      "website": "https://geekflare.com",
+      "trustCenter": "https://trust.geekflare.com",
+      "platform": "Comp AI",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=geekflare.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-27",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "Gem",
       "website": "https://www.gem.com/",
       "trustCenter": "https://trust.gem.com",
@@ -22207,6 +22231,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Kenno",
+      "website": "https://kenno.ai",
+      "trustCenter": "https://trust.kenno.ai/",
+      "platform": "Comp AI",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=kenno.ai&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-27",
+      "certifications": [
+        "SOC 2 Type I"
+      ]
+    },
+    {
       "name": "Kensho",
       "website": "https://kensho.com",
       "trustCenter": "https://trust.kensho.com",
@@ -27082,6 +27118,19 @@
       "lastVerified": "2026-11-01"
     },
     {
+      "name": "MVP One",
+      "website": "https://mvpone.com",
+      "trustCenter": "https://trust.mvpone.com",
+      "platform": "SafeBase",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=mvpone.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-27",
+      "certifications": [
+        "SOC 2 Type II",
+        "SOC 1"
+      ]
+    },
+    {
       "name": "Mwe",
       "website": "https://mwe.com",
       "trustCenter": "https://trustcenter.mwe.com",
@@ -27453,6 +27502,15 @@
       "platform": "Vanta",
       "iconUrl": "https://www.google.com/s2/favicons?domain=nearmap.com&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "Nebul",
+      "website": "https://nebul.com",
+      "trustCenter": "https://trust.nebul.com",
+      "platform": "SafeBase",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=nebul.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-27"
     },
     {
       "name": "Nectarhr",
@@ -36682,6 +36740,19 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Sellestial",
+      "website": "https://sellestial.com",
+      "trustCenter": "https://trust.sellestial.com",
+      "platform": "Scrut",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=sellestial.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-27",
+      "certifications": [
+        "SOC 2",
+        "ISO 27001"
+      ]
+    },
+    {
       "name": "Sema4",
       "website": "https://sema4.ai",
       "trustCenter": "https://trust.sema4.ai",
@@ -37002,6 +37073,18 @@
       "platform": "Vanta",
       "iconUrl": "https://www.google.com/s2/favicons?domain=sf-tensor.com&sz=128",
       "lastVerified": "2026-06-01"
+    },
+    {
+      "name": "sference",
+      "website": "https://sference.com",
+      "trustCenter": "https://trust.sference.com/",
+      "platform": "Vanta",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=sference.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-27",
+      "certifications": [
+        "SOC 2 Type I"
+      ]
     },
     {
       "name": "Shade",
@@ -45076,6 +45159,18 @@
       "lastVerified": "2026-06-01"
     },
     {
+      "name": "Webacy",
+      "website": "https://www.webacy.com",
+      "trustCenter": "https://trust.webacy.com",
+      "platform": "Vanta",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=webacy.com&sz=128",
+      "useBrandfetch": true,
+      "lastVerified": "2026-11-27",
+      "certifications": [
+        "SOC 2 Type II"
+      ]
+    },
+    {
       "name": "webAI",
       "website": "https://webai.com",
       "trustCenter": "https://trust.webai.com",
@@ -46909,8 +47004,8 @@
     }
   ],
   "meta": {
-    "total": 4267,
-    "generated": "2026-11-14T22:43:02.920Z",
+    "total": 4275,
+    "generated": "2026-11-27T18:53:53.111Z",
     "version": "1.0.0"
   }
 }

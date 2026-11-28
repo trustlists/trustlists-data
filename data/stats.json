@@ -1,13 +1,13 @@
 {
-  "totalCompanies": 4267,
+  "totalCompanies": 4275,
   "platformCounts": [
     {
       "platform": "Vanta",
-      "count": 2218
+      "count": 2221
     },
     {
       "platform": "SafeBase",
-      "count": 1283
+      "count": 1285
     },
     {
       "platform": "Oneleet",
@@ -47,11 +47,11 @@
     },
     {
       "platform": "Comp AI",
-      "count": 17
+      "count": 19
     },
     {
       "platform": "Scrut",
-      "count": 12
+      "count": 13
     },
     {
       "platform": "Delve",
@@ -110,5 +110,5 @@
       "count": 1
     }
   ],
-  "generated": "2026-11-14T22:43:03.015Z"
+  "generated": "2026-11-27T18:53:53.330Z"
 }
