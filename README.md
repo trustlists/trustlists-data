@@ -71,7 +71,7 @@ trustlists is free to use under the [Apache 2.0 License](https://www.apache.org/
 
 ⚠️ Non-compliant domains may be blocked without notice.
 
-See the full [API documentation](https://trustlists.org/developers) for code examples and technical details.
+See the full [API documentation](https://trustlists.org/developers/) for code examples and technical details.
 
 ## Contributing
 
