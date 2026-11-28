@@ -48,6 +48,7 @@ Each entry in `data/trust-centers.json` contains:
 |----------|-------------|
 | [`/api/trust-centers.json`](https://trustlists.org/api/trust-centers.json) | Full directory of trust centers |
 | [`/api/stats.json`](https://trustlists.org/api/stats.json) | Directory statistics by platform |
+| [`/api/frameworks.json`](https://trustlists.org/api/frameworks.json) | Sourced compliance framework metadata |
 
 No API key required. No rate limits.
 
@@ -63,8 +64,8 @@ trustlists is free to use under the [Apache 2.0 License](https://www.apache.org/
 
 ### Requirements
 
-- ✅ Standard `<a>` hyperlink — visible to users, not hidden via CSS
-- ✅ Dofollow link — no `rel="nofollow"`, `rel="sponsored"`, or `rel="ugc"`
+- ✅ Standard `<a>` hyperlink  -  visible to users, not hidden via CSS
+- ✅ Dofollow link  -  no `rel="nofollow"`, `rel="sponsored"`, or `rel="ugc"`
 - ✅ Placed in a visible area: footer, sidebar, or about/credits page
 - ✅ Readable anchor text such as "Data by trustlists" or "Powered by trustlists"
 
@@ -93,4 +94,4 @@ This data is licensed under the [Apache License 2.0](https://www.apache.org/lice
 
 ---
 
-**[trustlists.org](https://trustlists.org)** — The open directory for trust centers
+**[trustlists.org](https://trustlists.org)**  -  The open directory for trust centers
