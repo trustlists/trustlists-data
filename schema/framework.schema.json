@@ -360,7 +360,7 @@
           "format": "date"
         },
         "reviewedBy": {
-          "const": "trustlists research (agent-drafted)"
+          "const": "trustlists research"
         },
         "changelog": {
           "type": "array",
